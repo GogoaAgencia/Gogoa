@@ -10,7 +10,7 @@
 <meta property="og:title" content="¿Tus ventas reales cuadran con lo que te dicen tus anuncios?">
 <meta property="og:description" content="Auditoría de medición para ecommerce: GA4, Meta, Google Ads y cookies. Chequeo gratuito de 5 puntos.">
 <meta property="og:url" content="https://gogoa.vercel.app/auditoria-medicion">
-<meta name="theme-color" content="#D946EF">
+<meta name="theme-color" content="#24132E">
 
 <!-- 1) Consentimiento + Consent Mode v2 (compartido por toda la web) -->
 <script src="consent.js"></script>
@@ -37,83 +37,83 @@ fbq('track', 'PageView');
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--accent:#C026D3}
+:root{--accent:#D946EF}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:#FFFFFF;color:#111827;font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
-a{color:#7C3AED}a:hover{color:#5B21B6}
+body{margin:0;background:#FFFFFF;color:#24132E;font-family:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#A21CAF}a:hover{color:#86198F}
 summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-input:focus,select:focus{outline:2px solid #7C3AED;outline-offset:1px}
-a:focus-visible,button:focus-visible{outline:2px solid #7C3AED;outline-offset:3px}
+input:focus,select:focus{outline:2px solid #A21CAF;outline-offset:1px}
+a:focus-visible,button:focus-visible{outline:2px solid #A21CAF;outline-offset:3px}
 input[aria-invalid="true"]{border-color:#A3261B !important}
 button[disabled]{opacity:.6;cursor:wait}
 #wa-fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 16px;border:0;border-radius:999px;background:#075E54;color:#FFFFFF;font:inherit;font-weight:600;font-size:16px;cursor:pointer;box-shadow:0 12px 28px -10px rgba(7,94,84,.6)}
 #wa-fab svg{flex-shrink:0}
 @media (max-width:520px){#wa-fab span{display:none}#wa-fab{padding:0;width:56px;justify-content:center}}
-#wa-dialog{border:0;border-radius:16px;padding:28px;max-width:420px;width:calc(100% - 32px);color:#111827;font-family:'Inter',system-ui,sans-serif;box-shadow:0 30px 60px -20px rgba(17,24,39,.45)}
+#wa-dialog{border:0;border-radius:16px;padding:28px;max-width:420px;width:calc(100% - 32px);color:#24132E;font-family:'Schibsted Grotesk',system-ui,sans-serif;box-shadow:0 30px 60px -20px rgba(17,24,39,.45)}
 #wa-dialog::backdrop{background:rgba(17,24,39,.55)}
 #wa-dialog h2{margin:0 0 10px;font-size:22px;font-weight:800;letter-spacing:-0.02em}
-#wa-dialog p{margin:0 0 20px;font-size:16px;line-height:1.55;color:#374151}
+#wa-dialog p{margin:0 0 20px;font-size:16px;line-height:1.55;color:#4A3F55}
 #wa-dialog .row{display:flex;flex-wrap:wrap;gap:10px}
 #wa-dialog a,#wa-dialog button{flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:8px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
 #wa-dialog a{background:#075E54;color:#FFFFFF;border:0}
-#wa-dialog button{background:#FFFFFF;color:#111827;border:1.5px solid #D1D5DB}
+#wa-dialog button{background:#FFFFFF;color:#24132E;border:1.5px solid #DDD3E5}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 
-<div style="width: 100%; font-family: 'Inter', system-ui, sans-serif; color: #111827; background: #FFFFFF">
+<div style="width: 100%; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #24132E; background: #FFFFFF">
 
-<header style="border-bottom: 1px solid #E5E7EB; background: #FFFFFF">
+<header style="border-bottom: 1px solid #DDD3E5; background: #FFFFFF">
 <nav style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#inicio" style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.02em; color: #111827; text-decoration: none"><span style="color: #4C1D95">GOGOA</span><span style="color: #D946EF">.</span></a>
+<a href="#inicio" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.05em; color: #24132E; text-decoration: none">gogoa<span style="color: #D946EF">.</span></a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px">
-<a href="#que-revisamos" style="color: #111827; text-decoration: none">Qué revisamos</a>
-<a href="#proceso" style="color: #111827; text-decoration: none">Proceso</a>
-<a href="#precios" style="color: #111827; text-decoration: none">Precios</a>
-<a href="#faq" style="color: #111827; text-decoration: none">Preguntas</a>
-<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: #FFFFFF; font-weight: 600; text-decoration: none">Chequeo gratuito</a>
+<a href="#que-revisamos" style="color: #24132E; text-decoration: none">Qué revisamos</a>
+<a href="#proceso" style="color: #24132E; text-decoration: none">Proceso</a>
+<a href="#precios" style="color: #24132E; text-decoration: none">Precios</a>
+<a href="#faq" style="color: #24132E; text-decoration: none">Preguntas</a>
+<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: #24132E; font-weight: 600; text-decoration: none">Chequeo gratuito</a>
 </div>
 </nav>
 </header>
 
 <section id="inicio" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Auditoría de medición para ecommerce</p>
-<h1 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: clamp(38px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.03em">¿Tus ventas reales cuadran con lo que te dicen tus anuncios?</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.5; color: #374151; max-width: 560px">En 5 días hábiles revisamos GA4, Meta, Google Ads y tu banner de cookies. Te decimos si puedes fiarte de tus datos y qué arreglar primero, antes de invertir un euro más.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Auditoría de medición para ecommerce</p>
+<h1 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: clamp(38px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.03em">¿Tus ventas reales cuadran con lo que te dicen tus anuncios?</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; color: #4A3F55; max-width: 560px">En 5 días hábiles revisamos GA4, Meta, Google Ads y tu banner de cookies. Te decimos si puedes fiarte de tus datos y qué arreglar primero, antes de invertir un euro más.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
-<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: var(--accent); color: #FFFFFF; font-weight: 600; font-size: 17px; text-decoration: none">Pedir chequeo gratuito</a>
-<a href="#precios" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; border: 1.5px solid #111827; color: #111827; font-weight: 600; font-size: 17px; text-decoration: none">Ver precios</a>
+<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: var(--accent); color: #24132E; font-weight: 600; font-size: 17px; text-decoration: none">Pedir chequeo gratuito</a>
+<a href="#precios" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; border: 1.5px solid #24132E; color: #24132E; font-weight: 600; font-size: 17px; text-decoration: none">Ver precios</a>
 </div>
-<p style="margin: 0; font-size: 14px; color: #4B5563">Para tiendas en Shopify, WooCommerce y PrestaShop · Diagnóstico desde 390 € + IVA</p>
+<p style="margin: 0; font-size: 14px; color: #625B6B">Para tiendas en Shopify, WooCommerce y PrestaShop · Diagnóstico desde 390 € + IVA</p>
 </div>
 
-<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 1px 0 #E5E7EB, 0 24px 48px -32px rgba(76,29,149,0.28)">
+<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 1px 0 #DDD3E5, 0 24px 48px -32px rgba(76,29,149,0.28)">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 20px">Cuadre de ventas · 30 días</p>
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4B5563">Ejemplo ilustrativo</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 20px">Cuadre de ventas · 30 días</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #625B6B">Ejemplo ilustrativo</p>
 </div>
 <div style="display: flex; flex-direction: column; font-size: 15px">
-<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #F3F4F6; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #4B5563; text-transform: uppercase; letter-spacing: 0.06em">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #EEE8F3; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; color: #625B6B; text-transform: uppercase; letter-spacing: 0.06em">
 <span style="flex: 2 1 0">Fuente</span><span style="flex: 1 1 0; text-align: right">Pedidos</span><span style="flex: 1 1 0; text-align: right">Desviación</span>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #F3F4F6; font-weight: 600">
-<span style="flex: 2 1 0">Tienda (pedidos reales)</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums">412</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums">—</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #EEE8F3; font-weight: 600">
+<span style="flex: 2 1 0">Tienda (pedidos reales)</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums">412</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums">—</span>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #F3F4F6">
-<span style="flex: 2 1 0">GA4</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums">361</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #9A4A06">−12 %</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #EEE8F3">
+<span style="flex: 2 1 0">GA4</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums">361</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #9A4A06">−12 %</span>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #F3F4F6">
-<span style="flex: 2 1 0">Meta Ads</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums">488</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #A3261B">+18 %</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #EEE8F3">
+<span style="flex: 2 1 0">Meta Ads</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums">488</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #A3261B">+18 %</span>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0">
-<span style="flex: 2 1 0">Google Ads</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums">431</span><span style="flex: 1 1 0; text-align: right; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #9A4A06">+5 %</span>
+<span style="flex: 2 1 0">Google Ads</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums">431</span><span style="flex: 1 1 0; text-align: right; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #9A4A06">+5 %</span>
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
@@ -124,28 +124,28 @@ button[disabled]{opacity:.6;cursor:wait}
 </div>
 </section>
 
-<section style="background: #111827; color: #FFFFFF">
+<section style="background: #24132E; color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #F0ABFC">¿Te suena?</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Si has dicho alguna de estas frases, tu medición necesita una revisión</h2>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #F0ABFC">¿Te suena?</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Si has dicho alguna de estas frases, tu medición necesita una revisión</h2>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #374151; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Meta dice que vendemos más de lo que vendemos»</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #D1D5DB">Atribuciones infladas o eventos de compra duplicados entre píxel y API.</p>
+<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #4A3F55; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Meta dice que vendemos más de lo que vendemos»</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #DDD3E5">Atribuciones infladas o eventos de compra duplicados entre píxel y API.</p>
 </div>
-<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #374151; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«GA4 no cuadra con Shopify»</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #D1D5DB">Compras que no se registran, se registran dos veces o sin importe.</p>
+<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #4A3F55; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«GA4 no cuadra con Shopify»</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #DDD3E5">Compras que no se registran, se registran dos veces o sin importe.</p>
 </div>
-<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #374151; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Muchas ventas vienen de PayPal»</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #D1D5DB">La pasarela de pago se queda con el mérito y oculta la campaña real.</p>
+<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #4A3F55; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Muchas ventas vienen de PayPal»</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #DDD3E5">La pasarela de pago se queda con el mérito y oculta la campaña real.</p>
 </div>
-<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #374151; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Desde que cambiamos de tema, algo falla»</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #D1D5DB">Etiquetas que se pierden o se duplican al cambiar tema, apps o banner de cookies.</p>
+<div style="flex: 1 1 250px; min-width: 0; border: 1px solid #4A3F55; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">«Desde que cambiamos de tema, algo falla»</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #DDD3E5">Etiquetas que se pierden o se duplican al cambiar tema, apps o banner de cookies.</p>
 </div>
 </div>
 </div>
@@ -153,62 +153,62 @@ button[disabled]{opacity:.6;cursor:wait}
 
 <section id="que-revisamos" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Qué revisamos</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Seis bloques, y un cuadre final contra tus pedidos reales</h2>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Qué revisamos</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Seis bloques, y un cuadre final contra tus pedidos reales</h2>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">01</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">Cuadre de ventas</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Pedidos e ingresos de tu tienda frente a GA4, Meta y Google Ads en el mismo periodo, con la desviación de cada uno.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">01</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">Cuadre de ventas</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Pedidos e ingresos de tu tienda frente a GA4, Meta y Google Ads en el mismo periodo, con la desviación de cada uno.</p>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">02</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">GA4</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Eventos de ecommerce con importe e ID de pedido, compras duplicadas, pasarelas de pago y tráfico interno.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">02</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">GA4</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Eventos de ecommerce con importe e ID de pedido, compras duplicadas, pasarelas de pago y tráfico interno.</p>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">03</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">Meta Ads</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Píxel y API de Conversiones, deduplicación de eventos, calidad de coincidencia y dominio verificado.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">03</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">Meta Ads</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Píxel y API de Conversiones, deduplicación de eventos, calidad de coincidencia y dominio verificado.</p>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">04</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">Google Ads</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Conversiones primarias y secundarias, valores dinámicos, conversiones mejoradas y vínculo con GA4.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">04</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">Google Ads</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Conversiones primarias y secundarias, valores dinámicos, conversiones mejoradas y vínculo con GA4.</p>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">05</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">Consentimiento de cookies</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Banner, Consent Mode v2 y qué etiquetas se disparan antes y después de que el usuario acepte.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">05</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">Consentimiento de cookies</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Banner, Consent Mode v2 y qué etiquetas se disparan antes y después de que el usuario acepte.</p>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">06</p>
-<h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700">Atribución y UTMs</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #374151">Nomenclatura de campañas y tráfico «directo» o «no asignado» que esconde de dónde vienen tus ventas.</p>
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">06</p>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 22px; font-weight: 700">Atribución y UTMs</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A3F55">Nomenclatura de campañas y tráfico «directo» o «no asignado» que esconde de dónde vienen tus ventas.</p>
 </div>
 </div>
 </section>
 
-<section style="background: #F5F3FF">
+<section style="background: #EEE8F3">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Qué recibes</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Un diagnóstico que se lee en dos minutos</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #374151">Sin informes de 40 páginas. Lo que está mal, cuánto pesa en tu inversión y por dónde empezar.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Qué recibes</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Un diagnóstico que se lee en dos minutos</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A3F55">Sin informes de 40 páginas. Lo que está mal, cuánto pesa en tu inversión y por dónde empezar.</p>
 </div>
 <ol style="flex: 1 1 520px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
 <li style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 12px; padding: 24px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #7C3AED; line-height: 1">1</span>
-<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Informe ejecutivo de una página</strong><span style="font-size: 16px; line-height: 1.5; color: #374151">Semáforo por bloque y el cuadre de ventas de los últimos 30 días.</span></div>
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #A21CAF; line-height: 1">1</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Informe ejecutivo de una página</strong><span style="font-size: 16px; line-height: 1.5; color: #4A3F55">Semáforo por bloque y el cuadre de ventas de los últimos 30 días.</span></div>
 </li>
 <li style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 12px; padding: 24px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #7C3AED; line-height: 1">2</span>
-<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Plan de correcciones priorizado</strong><span style="font-size: 16px; line-height: 1.5; color: #374151">Ordenado por impacto en tu inversión publicitaria, con las horas que lleva cada arreglo.</span></div>
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #A21CAF; line-height: 1">2</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Plan de correcciones priorizado</strong><span style="font-size: 16px; line-height: 1.5; color: #4A3F55">Ordenado por impacto en tu inversión publicitaria, con las horas que lleva cada arreglo.</span></div>
 </li>
 <li style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 12px; padding: 24px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #7C3AED; line-height: 1">3</span>
-<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Llamada de 30 minutos</strong><span style="font-size: 16px; line-height: 1.5; color: #374151">Te explicamos los resultados y resolvemos dudas. Puedes arreglarlo con tu equipo o encargárnoslo.</span></div>
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #A21CAF; line-height: 1">3</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 18px">Llamada de 30 minutos</strong><span style="font-size: 16px; line-height: 1.5; color: #4A3F55">Te explicamos los resultados y resolvemos dudas. Puedes arreglarlo con tu equipo o encargárnoslo.</span></div>
 </li>
 </ol>
 </div>
@@ -216,103 +216,103 @@ button[disabled]{opacity:.6;cursor:wait}
 
 <section id="proceso" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Proceso</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">5 días hábiles. Tú solo dedicas unos 45 minutos</h2>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Proceso</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">5 días hábiles. Tú solo dedicas unos 45 minutos</h2>
 </div>
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 16px">
-<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #111827; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #4B5563">Día 0</span><strong style="font-family: 'Inter', system-ui, sans-serif; font-size: 20px">Solicitud</strong><span style="font-size: 15px; line-height: 1.5; color: #374151">Nos cuentas tu tienda y te respondemos en 24 h.</span>
+<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #24132E; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #625B6B">Día 0</span><strong style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 20px">Solicitud</strong><span style="font-size: 15px; line-height: 1.5; color: #4A3F55">Nos cuentas tu tienda y te respondemos en 24 h.</span>
 </li>
-<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #111827; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #4B5563">Días 1–2</span><strong style="font-family: 'Inter', system-ui, sans-serif; font-size: 20px">Accesos</strong><span style="font-size: 15px; line-height: 1.5; color: #374151">Una guía de una página para darnos acceso de lectura.</span>
+<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #24132E; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #625B6B">Días 1–2</span><strong style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 20px">Accesos</strong><span style="font-size: 15px; line-height: 1.5; color: #4A3F55">Una guía de una página para darnos acceso de lectura.</span>
 </li>
-<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #111827; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #4B5563">Días 2–4</span><strong style="font-family: 'Inter', system-ui, sans-serif; font-size: 20px">Auditoría</strong><span style="font-size: 15px; line-height: 1.5; color: #374151">Revisamos los seis bloques y cuadramos tus ventas.</span>
+<li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid #24132E; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #625B6B">Días 2–4</span><strong style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 20px">Auditoría</strong><span style="font-size: 15px; line-height: 1.5; color: #4A3F55">Revisamos los seis bloques y cuadramos tus ventas.</span>
 </li>
 <li style="flex: 1 1 200px; min-width: 0; border-top: 3px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #7C3AED">Día 5</span><strong style="font-family: 'Inter', system-ui, sans-serif; font-size: 20px">Entrega</strong><span style="font-size: 15px; line-height: 1.5; color: #374151">Informe, plan priorizado y llamada de 30 minutos.</span>
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; color: #A21CAF">Día 5</span><strong style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 20px">Entrega</strong><span style="font-size: 15px; line-height: 1.5; color: #4A3F55">Informe, plan priorizado y llamada de 30 minutos.</span>
 </li>
 </ol>
 </section>
 
-<section id="precios" style="background: #FFFFFF; border-top: 1px solid #E5E7EB; border-bottom: 1px solid #E5E7EB">
+<section id="precios" style="background: #FFFFFF; border-top: 1px solid #DDD3E5; border-bottom: 1px solid #DDD3E5">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Precios</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Precio cerrado. Sin sorpresas</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #374151">Si contratas la corrección en los 30 días siguientes al diagnóstico, te descontamos los 390 €.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Precios</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Precio cerrado. Sin sorpresas</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A3F55">Si contratas la corrección en los 30 días siguientes al diagnóstico, te descontamos los 390 €.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
-<div style="flex: 1 1 320px; min-width: 0; border: 1px solid #E5E7EB; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 24px; font-weight: 700">Diagnóstico</h3><p style="margin: 0; font-size: 15px; color: #4B5563">Saber si puedes fiarte de tus datos.</p></div>
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">390 €<span style="font-family: 'Inter', sans-serif; font-weight: 500; font-size: 16px; color: #4B5563"> + IVA</span></p>
-<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #1F2937; flex-grow: 1">
+<div style="flex: 1 1 320px; min-width: 0; border: 1px solid #DDD3E5; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 24px; font-weight: 700">Diagnóstico</h3><p style="margin: 0; font-size: 15px; color: #625B6B">Saber si puedes fiarte de tus datos.</p></div>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">390 €<span style="font-family: 'Schibsted Grotesk', sans-serif; font-weight: 500; font-size: 16px; color: #625B6B"> + IVA</span></p>
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #24132E; flex-grow: 1">
 <li>Auditoría de los seis bloques</li><li>Cuadre de ventas de 30 días</li><li>Informe y plan priorizado</li><li>Llamada de 30 minutos</li><li>Entrega en 5 días hábiles</li>
 </ul>
-<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; border: 1.5px solid #111827; color: #111827; font-weight: 600; text-decoration: none">Solicitar diagnóstico</a>
+<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; border: 1.5px solid #24132E; color: #24132E; font-weight: 600; text-decoration: none">Solicitar diagnóstico</a>
 </div>
-<div style="flex: 1 1 320px; min-width: 0; border: 2px solid var(--accent); border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px; background: #FDF4FF">
-<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; align-self: flex-start; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 999px; background: var(--accent); color: #FFFFFF">Recomendado</p><h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 24px; font-weight: 700">Diagnóstico + Corrección</h3><p style="margin: 0; font-size: 15px; color: #4B5563">Lo revisamos y lo dejamos funcionando.</p></div>
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">990 €<span style="font-family: 'Inter', sans-serif; font-weight: 500; font-size: 16px; color: #4B5563"> + IVA</span></p>
-<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #1F2937; flex-grow: 1">
+<div style="flex: 1 1 320px; min-width: 0; border: 2px solid var(--accent); border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px; background: #F7F1FA">
+<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; align-self: flex-start; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 999px; background: var(--accent); color: #24132E">Recomendado</p><h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 24px; font-weight: 700">Diagnóstico + Corrección</h3><p style="margin: 0; font-size: 15px; color: #625B6B">Lo revisamos y lo dejamos funcionando.</p></div>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">990 €<span style="font-family: 'Schibsted Grotesk', sans-serif; font-weight: 500; font-size: 16px; color: #625B6B"> + IVA</span></p>
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #24132E; flex-grow: 1">
 <li>Todo lo del diagnóstico</li><li>Corrección en GA4, Meta, Google Ads y consentimiento</li><li>API de Conversiones de Meta configurada</li><li>Verificación final con compra de prueba</li><li>Entrega en 10–15 días hábiles</li>
 </ul>
-<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; background: var(--accent); color: #FFFFFF; font-weight: 600; text-decoration: none">Solicitar diagnóstico + corrección</a>
+<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; background: var(--accent); color: #24132E; font-weight: 600; text-decoration: none">Solicitar diagnóstico + corrección</a>
 </div>
-<div style="flex: 1 1 320px; min-width: 0; border: 1px solid #E5E7EB; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 24px; font-weight: 700">Mantenimiento</h3><p style="margin: 0; font-size: 15px; color: #4B5563">Que no se vuelva a romper.</p></div>
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">149 €<span style="font-family: 'Inter', sans-serif; font-weight: 500; font-size: 16px; color: #4B5563"> /mes + IVA</span></p>
-<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #1F2937; flex-grow: 1">
+<div style="flex: 1 1 320px; min-width: 0; border: 1px solid #DDD3E5; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 24px; font-weight: 700">Mantenimiento</h3><p style="margin: 0; font-size: 15px; color: #625B6B">Que no se vuelva a romper.</p></div>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.02em">149 €<span style="font-family: 'Schibsted Grotesk', sans-serif; font-weight: 500; font-size: 16px; color: #625B6B"> /mes + IVA</span></p>
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #24132E; flex-grow: 1">
 <li>Cuadre mensual de ventas</li><li>Revisión tras cambios de tema o apps</li><li>Aviso si caen las conversiones</li><li>Mínimo 3 meses</li>
 </ul>
-<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; border: 1.5px solid #111827; color: #111827; font-weight: 600; text-decoration: none">Consultar</a>
+<a data-cta="chequeo" href="#chequeo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 8px; border: 1.5px solid #24132E; color: #24132E; font-weight: 600; text-decoration: none">Consultar</a>
 </div>
 </div>
 </div>
 </section>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
-<div style="background: #4C1D95; color: #FFFFFF; border-radius: 16px; padding: clamp(28px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="background: #24132E; color: #FFFFFF; border-radius: 16px; padding: clamp(28px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #F0ABFC">Para agencias</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1">¿Llevas ecommerce y no tienes perfil técnico de medición?</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #D1D5DB">Hacemos el diagnóstico en marca blanca, con el informe en tu identidad. Tú mantienes la relación con el cliente.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #F0ABFC">Para agencias</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1">¿Llevas ecommerce y no tienes perfil técnico de medición?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #DDD3E5">Hacemos el diagnóstico en marca blanca, con el informe en tu identidad. Tú mantienes la relación con el cliente.</p>
 </div>
-<a data-cta="marca_blanca" href="mailto:clientes@gogoa.es?subject=Auditor%C3%ADa%20en%20marca%20blanca" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: #FFFFFF; color: #111827; font-weight: 600; text-decoration: none">Hablar de marca blanca</a>
+<a data-cta="marca_blanca" href="mailto:clientes@gogoa.es?subject=Auditor%C3%ADa%20en%20marca%20blanca" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: #FFFFFF; color: #24132E; font-weight: 600; text-decoration: none">Hablar de marca blanca</a>
 </div>
 </section>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 88px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Quién está detrás</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 32px; line-height: 1.1">Borja, fundador de Gogoa</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #374151">Especialista en captación y medición digital. Antes de Gogoa trabajé en proyectos de marketing y datos para marcas como Mercadona, Toyota, Leroy Merlin y MásMóvil. Hoy ayudo a ecommerce y negocios locales a invertir en anuncios con datos en los que se puede confiar.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Quién está detrás</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 32px; line-height: 1.1">Borja, fundador de Gogoa</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3F55">Especialista en captación y medición digital. Antes de Gogoa trabajé en proyectos de marketing y datos para marcas como Mercadona, Toyota, Leroy Merlin y MásMóvil. Hoy ayudo a ecommerce y negocios locales a invertir en anuncios con datos en los que se puede confiar.</p>
 </div>
 </section>
 
-<section id="faq" style="background: #F5F3FF">
+<section id="faq" style="background: #EEE8F3">
 <div style="max-width: 860px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Preguntas frecuentes</h2>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(30px, 4.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em">Preguntas frecuentes</h2>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <details style="background: #FFFFFF; border-radius: 12px; padding: 22px 24px">
 <summary style="font-weight: 600; font-size: 18px">¿Necesitáis acceso de administrador?</summary>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #374151">No para el diagnóstico: basta con acceso de lectura a GA4, Meta Business, Google Ads y tu tienda. Te enviamos una guía paso a paso.</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A3F55">No para el diagnóstico: basta con acceso de lectura a GA4, Meta Business, Google Ads y tu tienda. Te enviamos una guía paso a paso.</p>
 </details>
 <details style="background: #FFFFFF; border-radius: 12px; padding: 22px 24px">
 <summary style="font-weight: 600; font-size: 18px">¿Funciona si ya trabajo con una agencia?</summary>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #374151">Sí. El informe sirve para que tu agencia corrija lo necesario, o para que lo hagamos nosotros si lo prefieres.</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A3F55">Sí. El informe sirve para que tu agencia corrija lo necesario, o para que lo hagamos nosotros si lo prefieres.</p>
 </details>
 <details style="background: #FFFFFF; border-radius: 12px; padding: 22px 24px">
 <summary style="font-weight: 600; font-size: 18px">¿Revisáis si mi web cumple el RGPD?</summary>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #374151">Revisamos la configuración técnica del banner y del Consent Mode. No es asesoramiento legal: para el cumplimiento normativo, consulta con un abogado.</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A3F55">Revisamos la configuración técnica del banner y del Consent Mode. No es asesoramiento legal: para el cumplimiento normativo, consulta con un abogado.</p>
 </details>
 <details style="background: #FFFFFF; border-radius: 12px; padding: 22px 24px">
 <summary style="font-weight: 600; font-size: 18px">¿Qué plataformas cubrís?</summary>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #374151">Shopify, WooCommerce y PrestaShop. Si tu tienda es un desarrollo a medida, escríbenos y lo valoramos.</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A3F55">Shopify, WooCommerce y PrestaShop. Si tu tienda es un desarrollo a medida, escríbenos y lo valoramos.</p>
 </details>
 <details style="background: #FFFFFF; border-radius: 12px; padding: 22px 24px">
 <summary style="font-weight: 600; font-size: 18px">¿Y si todo está bien?</summary>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #374151">Te lo confirmamos por escrito, con el cuadre que lo demuestra. Así puedes subir presupuesto con tranquilidad.</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A3F55">Te lo confirmamos por escrito, con el cuadre que lo demuestra. Así puedes subir presupuesto con tranquilidad.</p>
 </details>
 </div>
 </div>
@@ -320,66 +320,66 @@ button[disabled]{opacity:.6;cursor:wait}
 
 <section id="chequeo" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7C3AED">Chequeo gratuito</p>
-<h2 style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Empieza por un chequeo de 5 puntos, gratis</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #374151">Revisamos desde fuera lo que se ve sin accesos: etiquetas instaladas, banner de cookies, píxel y duplicados evidentes. Te respondemos por email en 24 h laborables, sin compromiso.</p>
+<p style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A21CAF">Chequeo gratuito</p>
+<h2 style="margin: 0; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Empieza por un chequeo de 5 puntos, gratis</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A3F55">Revisamos desde fuera lo que se ve sin accesos: etiquetas instaladas, banner de cookies, píxel y duplicados evidentes. Te respondemos por email en 24 h laborables, sin compromiso.</p>
 <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 12px">
-<p style="margin: 0; font-size: 16px; font-weight: 600; color: #111827">¿Prefieres hablarlo directamente?</p>
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #24132E">¿Prefieres hablarlo directamente?</p>
 <a data-wa="formulario" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20auditor%C3%ADa%20de%20medici%C3%B3n%20de%20mi%20tienda%20online." target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1.5px solid #075E54; color: #075E54; font-weight: 600; font-size: 16px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp · 618 792 084</a>
 </div>
 </div>
-<form id="lead-form" novalidate style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<form id="lead-form" novalidate style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border: 1px solid #DDD3E5; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <label for="f-nombre" style="font-weight: 600; font-size: 15px">Nombre</label>
-<input id="f-nombre" name="nombre" type="text" required autocomplete="name" placeholder="María García" style="min-height: 48px; padding: 0 14px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<input id="f-nombre" name="nombre" type="text" required autocomplete="name" placeholder="María García" style="min-height: 48px; padding: 0 14px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 </div>
 <div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<label for="f-tel" style="font-weight: 600; font-size: 15px">Teléfono <span style="font-weight: 400; color: #4B5563">(opcional)</span></label>
-<input id="f-tel" name="telefono" type="tel" autocomplete="tel" placeholder="+34 600 000 000" style="min-height: 48px; padding: 0 14px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<label for="f-tel" style="font-weight: 600; font-size: 15px">Teléfono <span style="font-weight: 400; color: #625B6B">(opcional)</span></label>
+<input id="f-tel" name="telefono" type="tel" autocomplete="tel" placeholder="+34 600 000 000" style="min-height: 48px; padding: 0 14px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="f-url" style="font-weight: 600; font-size: 15px">URL de tu tienda</label>
-<input id="f-url" name="url" type="url" required autocomplete="url" placeholder="https://tutienda.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<input id="f-url" name="url" type="url" required autocomplete="url" placeholder="https://tutienda.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <label for="f-plat" style="font-weight: 600; font-size: 15px">Plataforma</label>
-<select id="f-plat" name="plataforma" style="min-height: 48px; padding: 0 12px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<select id="f-plat" name="plataforma" style="min-height: 48px; padding: 0 12px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 <option>Shopify</option><option>WooCommerce</option><option>PrestaShop</option><option>Otra</option>
 </select>
 </div>
 <div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <label for="f-inv" style="font-weight: 600; font-size: 15px">Inversión en anuncios/mes</label>
-<select id="f-inv" name="inversion" style="min-height: 48px; padding: 0 12px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<select id="f-inv" name="inversion" style="min-height: 48px; padding: 0 12px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 <option>Menos de 1.000 €</option><option>1.000 – 5.000 €</option><option>5.000 – 15.000 €</option><option>Más de 15.000 €</option>
 </select>
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="f-mail" style="font-weight: 600; font-size: 15px">Email</label>
-<input id="f-mail" name="email" type="email" required autocomplete="email" placeholder="tu@email.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #9CA3AF; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #111827">
+<input id="f-mail" name="email" type="email" required autocomplete="email" placeholder="tu@email.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #A99DB5; border-radius: 8px; font: inherit; font-size: 16px; background: #FFFFFF; color: #24132E">
 </div>
 <div style="display: flex; gap: 10px; align-items: flex-start">
-<input id="f-priv" name="privacidad" type="checkbox" required value="Acepta" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #C026D3; flex-shrink: 0">
-<label for="f-priv" style="font-size: 14px; line-height: 1.5; color: #374151">He leído la <a href="privacidad.html">política de privacidad</a>.</label>
+<input id="f-priv" name="privacidad" type="checkbox" required value="Acepta" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #A21CAF; flex-shrink: 0">
+<label for="f-priv" style="font-size: 14px; line-height: 1.5; color: #4A3F55">He leído la <a href="privacidad.html">política de privacidad</a>.</label>
 </div>
 <div style="display: flex; gap: 10px; align-items: flex-start">
-<input id="f-com" name="comunicaciones" type="checkbox" value="Sí, acepta comunicaciones comerciales (email y WhatsApp)" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #C026D3; flex-shrink: 0">
-<label for="f-com" style="font-size: 14px; line-height: 1.5; color: #374151">Quiero recibir novedades y propuestas de Gogoa por email y WhatsApp. Puedes darte de baja cuando quieras.</label>
+<input id="f-com" name="comunicaciones" type="checkbox" value="Sí, acepta comunicaciones comerciales (email y WhatsApp)" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #A21CAF; flex-shrink: 0">
+<label for="f-com" style="font-size: 14px; line-height: 1.5; color: #4A3F55">Quiero recibir novedades y propuestas de Gogoa por email y WhatsApp. Puedes darte de baja cuando quieras.</label>
 </div>
 <input type="hidden" name="_subject" value="🚀 Nuevo lead desde gogoa.es · Auditoría de medición"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="servicio" value="Auditoría de medición (chequeo gratuito)"><input type="hidden" name="pagina" value="/auditoria-medicion/"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="fbclid"><input type="hidden" name="gclid">
 <p id="form-msg" role="status" aria-live="polite" style="margin: 0; font-size: 15px; line-height: 1.5"></p>
-<button id="form-btn" type="submit" style="min-height: 52px; border: 0; border-radius: 8px; background: var(--accent); color: #FFFFFF; font: inherit; font-weight: 600; font-size: 17px; cursor: pointer">Quiero mi chequeo gratuito</button>
-<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4B5563">Responsable: Biurrun Inversiones, S.L. (Gogoa). Usamos tus datos para responder a tu solicitud y, si lo marcas, para enviarte comunicaciones. Puedes ejercer tus derechos en clientes@gogoa.es. <a href="privacidad.html">Política de privacidad</a>.</p>
+<button id="form-btn" type="submit" style="min-height: 52px; border: 0; border-radius: 8px; background: var(--accent); color: #24132E; font: inherit; font-weight: 600; font-size: 17px; cursor: pointer">Quiero mi chequeo gratuito</button>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #625B6B">Responsable: Biurrun Inversiones, S.L. (Gogoa). Usamos tus datos para responder a tu solicitud y, si lo marcas, para enviarte comunicaciones. Puedes ejercer tus derechos en clientes@gogoa.es. <a href="privacidad.html">Política de privacidad</a>.</p>
 </form>
 </section>
 
-<footer style="border-top: 1px solid #E5E7EB">
-<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4B5563">
-<span style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #111827"><span style="color: #4C1D95">GOGOA</span><span style="color: #D946EF">.</span></span>
-<span><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a> · <a data-wa="footer" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20auditor%C3%ADa%20de%20medici%C3%B3n%20de%20mi%20tienda%20online." target="_blank" rel="noopener">WhatsApp 618 792 084</a> · <a href="/#aviso-legal">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <button type="button" id="cookie-settings" style="background:none;border:0;padding:0;font:inherit;color:#7C3AED;text-decoration:underline;cursor:pointer">Configurar cookies</button></span>
+<footer style="border-top: 1px solid #DDD3E5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #625B6B">
+<span style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #24132E">gogoa<span style="color: #D946EF">.</span></span>
+<span><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a> · <a data-wa="footer" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20auditor%C3%ADa%20de%20medici%C3%B3n%20de%20mi%20tienda%20online." target="_blank" rel="noopener">WhatsApp 618 792 084</a> · <a href="/#aviso-legal">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <button type="button" id="cookie-settings" style="background:none;border:0;padding:0;font:inherit;color:#A21CAF;text-decoration:underline;cursor:pointer">Configurar cookies</button></span>
 <span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="#" data-cookie-settings>Configurar cookies</a></span>
 </div>
 </footer>
