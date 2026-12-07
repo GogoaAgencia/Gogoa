@@ -12,17 +12,8 @@
 <meta property="og:url" content="https://gogoa.vercel.app/auditoria-medicion">
 <meta name="theme-color" content="#D946EF">
 
-<!-- 1) Consent Mode v2: todo denegado hasta que el usuario acepte -->
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('consent', 'default', {
-  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
-  analytics_storage: 'denied', wait_for_update: 500
-});
-gtag('set', 'ads_data_redaction', true);
-gtag('set', 'url_passthrough', true);
-</script>
+<!-- 1) Consentimiento + Consent Mode v2 (compartido por toda la web) -->
+<script src="consent.js"></script>
 
 <!-- 2) Google tag: GA4 + Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TR0SJVF411"></script>
@@ -39,7 +30,7 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('consent', 'revoke');
+fbq('consent', window.GogoaConsent && GogoaConsent.has('publicidad') ? 'grant' : 'revoke');
 fbq('init', '1563652121852282');
 fbq('track', 'PageView');
 </script>
@@ -71,18 +62,9 @@ button[disabled]{opacity:.6;cursor:wait}
 #wa-dialog a{background:#075E54;color:#FFFFFF;border:0}
 #wa-dialog button{background:#FFFFFF;color:#111827;border:1.5px solid #D1D5DB}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-#cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin-left:auto;background:#111827;color:#FFFFFF;border-radius:12px;padding:20px;display:none;flex-direction:column;gap:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);font-size:15px;line-height:1.5}
-#cookie-banner.show{display:flex}
-#cookie-banner p{margin:0}
-#cookie-banner a{color:#F0ABFC}
-#cookie-banner .row{display:flex;flex-wrap:wrap;gap:10px}
-#cookie-banner button{min-height:44px;padding:0 18px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;flex:1 1 140px}
-#cookie-banner .accept{background:#FFFFFF;color:#111827;border:0}
-#cookie-banner .reject{background:transparent;color:#FFFFFF;border:1.5px solid #FFFFFF}
 </style>
 </head>
 <body>
-<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1563652121852282&ev=PageView&noscript=1"></noscript>
 
 
 <div style="width: 100%; font-family: 'Inter', system-ui, sans-serif; color: #111827; background: #FFFFFF">
@@ -381,19 +363,24 @@ button[disabled]{opacity:.6;cursor:wait}
 </div>
 <div style="display: flex; gap: 10px; align-items: flex-start">
 <input id="f-priv" name="privacidad" type="checkbox" required value="Acepta" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #C026D3; flex-shrink: 0">
-<label for="f-priv" style="font-size: 14px; line-height: 1.5; color: #374151">Acepto la <a href="/#privacidad">política de privacidad</a> y recibir comunicaciones de Gogoa.</label>
+<label for="f-priv" style="font-size: 14px; line-height: 1.5; color: #374151">He leído la <a href="privacidad.html">política de privacidad</a>.</label>
+</div>
+<div style="display: flex; gap: 10px; align-items: flex-start">
+<input id="f-com" name="comunicaciones" type="checkbox" value="Sí, acepta comunicaciones comerciales (email y WhatsApp)" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #C026D3; flex-shrink: 0">
+<label for="f-com" style="font-size: 14px; line-height: 1.5; color: #374151">Quiero recibir novedades y propuestas de Gogoa por email y WhatsApp. Puedes darte de baja cuando quieras.</label>
 </div>
 <input type="hidden" name="_subject" value="🚀 Nuevo lead desde gogoa.es · Auditoría de medición"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="servicio" value="Auditoría de medición (chequeo gratuito)"><input type="hidden" name="pagina" value="/auditoria-medicion/"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="fbclid"><input type="hidden" name="gclid">
 <p id="form-msg" role="status" aria-live="polite" style="margin: 0; font-size: 15px; line-height: 1.5"></p>
 <button id="form-btn" type="submit" style="min-height: 52px; border: 0; border-radius: 8px; background: var(--accent); color: #FFFFFF; font: inherit; font-weight: 600; font-size: 17px; cursor: pointer">Quiero mi chequeo gratuito</button>
-<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4B5563">Usaremos tus datos solo para responder a tu solicitud. <a href="/#privacidad">Política de privacidad</a>.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4B5563">Responsable: Gogoa. Usamos tus datos para responder a tu solicitud y, si lo marcas, para enviarte comunicaciones. Puedes ejercer tus derechos en clientes@gogoa.es. <a href="privacidad.html">Política de privacidad</a>.</p>
 </form>
 </section>
 
 <footer style="border-top: 1px solid #E5E7EB">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4B5563">
 <span style="font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #111827"><span style="color: #4C1D95">GOGOA</span><span style="color: #D946EF">.</span></span>
-<span><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a> · <a data-wa="footer" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20auditor%C3%ADa%20de%20medici%C3%B3n%20de%20mi%20tienda%20online." target="_blank" rel="noopener">WhatsApp 618 792 084</a> · <a href="/#aviso-legal">Aviso legal</a> · <a href="/#privacidad">Privacidad</a> · <a href="/#cookies">Cookies</a> · <button type="button" id="cookie-settings" style="background:none;border:0;padding:0;font:inherit;color:#7C3AED;text-decoration:underline;cursor:pointer">Configurar cookies</button></span>
+<span><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a> · <a data-wa="footer" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20auditor%C3%ADa%20de%20medici%C3%B3n%20de%20mi%20tienda%20online." target="_blank" rel="noopener">WhatsApp 618 792 084</a> · <a href="/#aviso-legal">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <button type="button" id="cookie-settings" style="background:none;border:0;padding:0;font:inherit;color:#7C3AED;text-decoration:underline;cursor:pointer">Configurar cookies</button></span>
+<span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="#" data-cookie-settings>Configurar cookies</a></span>
 </div>
 </footer>
 
@@ -409,13 +396,6 @@ button[disabled]{opacity:.6;cursor:wait}
 </div>
 </dialog>
 
-<div id="cookie-banner" role="dialog" aria-label="Preferencias de cookies">
-<p>Usamos cookies de analítica y publicidad (Google y Meta) para medir qué funciona en esta página. Solo se activan si las aceptas. <a href="/#cookies">Más información</a>.</p>
-<div class="row">
-<button type="button" class="reject" id="cookie-reject">Rechazar</button>
-<button type="button" class="accept" id="cookie-accept">Aceptar</button>
-</div>
-</div>
 
 <script>
 /* ===== CONFIGURACIÓN ===== */
@@ -424,35 +404,7 @@ var FORM_ENDPOINT = 'https://formsubmit.co/ajax/borjai.agencia@gmail.com';
 // Etiqueta de la conversión de Google Ads (Herramientas > Conversiones). Vacío = no se envía.
 var ADS_CONVERSION = ''; // ej. 'AW-11341761661/AbCdEfGhIjk'
 
-/* ===== Consentimiento ===== */
-(function(){
-  var KEY = 'gogoa_consent_v1';
-  var banner = document.getElementById('cookie-banner');
-  var clarityLoaded = false;
-  function loadClarity(){
-    if (clarityLoaded) return; clarityLoaded = true;
-    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","x2d662lms5");
-  }
-  function apply(granted){
-    if (granted) loadClarity();
-    var v = granted ? 'granted' : 'denied';
-    gtag('consent', 'update', {ad_storage:v, ad_user_data:v, ad_personalization:v, analytics_storage:v});
-    fbq('consent', granted ? 'grant' : 'revoke');
-  }
-  function save(granted){
-    try { localStorage.setItem(KEY, granted ? 'granted' : 'denied'); } catch(e){}
-    apply(granted); banner.classList.remove('show');
-  }
-  var stored = null;
-  try { stored = localStorage.getItem(KEY); } catch(e){}
-  if (stored) { apply(stored === 'granted'); } else { banner.classList.add('show'); }
-  document.getElementById('cookie-accept').addEventListener('click', function(){ save(true); });
-  document.getElementById('cookie-reject').addEventListener('click', function(){ save(false); });
-  var s = document.getElementById('cookie-settings');
-  if (s) s.addEventListener('click', function(){ banner.classList.add('show'); });
-})();
+/* Consentimiento: lo gestiona consent.js */
 
 /* ===== Clics en CTA ===== */
 document.querySelectorAll('[data-cta]').forEach(function(el){
@@ -506,7 +458,7 @@ document.querySelectorAll('[data-cta]').forEach(function(el){
     var bad = null, text = '';
     [nombre, url, mail, priv].forEach(function(f){ f.removeAttribute('aria-invalid'); });
     if (url.value && !/^https?:\/\//i.test(url.value)) { url.value = 'https://' + url.value.trim(); }
-    if (!priv.checked) { bad = priv; text = 'Acepta la política de privacidad para poder enviarlo.'; }
+    if (!priv.checked) { bad = priv; text = 'Marca que has leído la política de privacidad para poder enviarlo.'; }
     if (!mail.value || !mail.checkValidity()) { bad = mail; text = 'Escribe un email válido para poder responderte.'; }
     if (!url.value) { bad = url; text = 'Escribe la URL de tu tienda.'; }
     if (!nombre.value.trim()) { bad = nombre; text = 'Escribe tu nombre.'; }

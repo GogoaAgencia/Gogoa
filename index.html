@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#24132E">
+  <!-- Consentimiento + Consent Mode v2: debe ir antes de cualquier etiqueta -->
+  <script src="consent.js"></script>
   <title>Gogoa · Más clientes, y sabiendo de dónde viene cada uno</title>
   <meta name="description" content="Montamos anuncios, web y WhatsApp conectados para captar clientes, y medimos cada paso para que inviertas donde funciona. Auditoría de medición y analítica para ecommerce. Diagnóstico gratis.">
   <meta property="og:title" content="Gogoa · Más clientes, y sabiendo de dónde viene cada uno">
@@ -210,6 +212,7 @@
     .form-success, .form-error { display: none; padding: 14px 16px; border-radius: var(--r-s); font-size: .95rem; font-weight: 500; }
     .form-success { background: #E7F6EE; color: #0E5B3A; }
     .form-error { background: #FDECEC; color: #991B1B; }
+    .info-rgpd { font-size: .8125rem; line-height: 1.5; color: var(--pizarra); }
 
     /* ── Pie ── */
     .pie { background: var(--tinta); color: var(--lila-claro); padding: 56px 0 40px; font-size: var(--t-0); }
@@ -418,12 +421,17 @@
                 <textarea id="mensaje" name="mensaje" required placeholder="Qué vendes, a quién y qué te gustaría conseguir"></textarea>
               </div>
               <label class="legal campo-ancho">
-                <input type="checkbox" name="privacidad" required>
-                <span>Acepto la <a href="#privacidad">política de privacidad</a> y recibir comunicaciones de Gogoa.</span>
+                <input type="checkbox" name="privacidad" value="Leída y aceptada" required>
+                <span>He leído la <a href="privacidad.html">política de privacidad</a>. <span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <label class="legal campo-ancho">
+                <input type="checkbox" name="comunicaciones" value="Sí, acepta comunicaciones comerciales (email y WhatsApp)">
+                <span>Quiero recibir novedades y propuestas de Gogoa por email y WhatsApp. Puedes darte de baja cuando quieras.</span>
               </label>
               <button type="submit" class="boton boton-principal campo-ancho" id="submitBtn">Pedir diagnóstico gratis</button>
               <div class="form-success campo-ancho" id="formSuccess" role="status">Recibido. Te escribimos en menos de 24 h.</div>
               <div class="form-error campo-ancho" id="formError" role="alert">No se ha podido enviar. Prueba de nuevo o escríbenos por WhatsApp.</div>
+              <p class="info-rgpd campo-ancho">Responsable: Gogoa. Usamos tus datos para responder a tu solicitud y, si lo marcas, para enviarte comunicaciones. No los cedemos a terceros salvo a los proveedores que nos prestan servicio. Puedes ejercer tus derechos escribiendo a clientes@gogoa.es. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
             </div>
           </form>
         </div>
@@ -439,14 +447,15 @@
           <p>Captación y medición para pymes y tiendas online.</p>
         </div>
         <ul>
-          <li><a href="mailto:hola@gogoa.es">hola@gogoa.es</a></li>
+          <li><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a></li>
           <li><a href="https://wa.me/34618792084" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="https://instagram.com/gogoa.es" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
         <ul>
-          <li><a href="#aviso-legal">Aviso legal</a></li>
-          <li><a href="#privacidad">Privacidad</a></li>
-          <li><a href="#cookies">Cookies</a></li>
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+          <li><a href="#" data-cookie-settings>Configurar cookies</a></li>
         </ul>
       </div>
       <p class="pie-legal">© 2026 Gogoa</p>
@@ -554,7 +563,7 @@
         return;
       }
       if (!privacidad) {
-        errorEl.textContent = 'Para enviarlo, acepta la política de privacidad.';
+        errorEl.textContent = 'Para enviarlo, marca que has leído la política de privacidad.';
         errorEl.style.display = 'block';
         return;
       }
@@ -614,8 +623,6 @@
   <!-- Google tag: GA4 + Google Ads (un solo cargador) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TR0SJVF411"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-TR0SJVF411');
     gtag('config', 'AW-11341761661');
@@ -632,18 +639,11 @@
   t.src=v;s=b.getElementsByTagName(e)[0];
   s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('consent', window.GogoaConsent && GogoaConsent.has('publicidad') ? 'grant' : 'revoke');
   fbq('init', '1563652121852282');
   fbq('track', 'PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1563652121852282&ev=PageView&noscript=1" alt=""></noscript>
 
-  <!-- Microsoft Clarity -->
-  <script>
-    (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "x2d662lms5");
-  </script>
+  <!-- Microsoft Clarity: lo carga consent.js solo si se acepta la analítica -->
 </body>
 </html>

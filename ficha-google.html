@@ -6,6 +6,9 @@
 <title>Tu negocio en Google Maps · 150€ pago único | Gogoa</title>
 <meta name="description" content="Te montamos la ficha de tu negocio en Google Maps, completa y verificada. 150€ + IVA, pago único, sin cuotas. Para que te llamen los clientes de tu zona.">
 
+<!-- Consentimiento + Consent Mode v2 (compartido por toda la web) -->
+<script src="consent.js"></script>
+
 <!-- Meta Pixel -->
 <script>window.__pageLoadT = Date.now();</script>
 <script>
@@ -14,29 +17,20 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('consent', window.GogoaConsent && GogoaConsent.has('publicidad') ? 'grant' : 'revoke');
 fbq('init', '1563652121852282');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1563652121852282&ev=PageView&noscript=1"/></noscript>
 
 <!-- GA4 + Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TR0SJVF411"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-TR0SJVF411');
 gtag('config', 'AW-11341761661');
 </script>
 
-<!-- Microsoft Clarity -->
-<script>
-(function(c,l,a,r,i,t,y){
-c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-})(window, document, "clarity", "script", "x2d662lms5");
-</script>
+<!-- Microsoft Clarity: lo carga consent.js solo si se acepta la analítica -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -512,7 +506,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </section>
 
 <footer class="footer">
-  <a href="index.html">GOGOA.</a> · Tu compañero digital · <a href="https://wa.me/34618792084">WhatsApp</a>
+  <a href="index.html">GOGOA.</a> · Tu compañero digital · <a href="https://wa.me/34618792084">WhatsApp</a><br>
+  <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="#" data-cookie-settings>Configurar cookies</a>
 </footer>
 
 <script>
