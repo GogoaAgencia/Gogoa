@@ -143,6 +143,87 @@
     .capa p { color: var(--pizarra); margin-top: 10px; max-width: 40ch; }
     .capa-ia { border-top-color: var(--fucsia); }
 
+    /* ── Caminos ── */
+    .caminos { padding: 0 0 24px; }
+    .caminos-rejilla { display: grid; gap: 16px; }
+    @media (min-width: 820px) { .caminos-rejilla { grid-template-columns: 1fr 1fr; } }
+    .camino { display: grid; gap: 8px; padding: 26px 28px; border: 1.5px solid var(--linea); border-radius: var(--r-l); text-decoration: none; color: var(--tinta); background: #fff; transition: border-color .15s ease; }
+    .camino:hover { border-color: var(--tinta); }
+    .camino-titulo { font-weight: 700; font-size: var(--t-3); letter-spacing: -0.02em; line-height: 1.2; }
+    .camino-texto { color: var(--pizarra); max-width: 50ch; }
+    .camino-accion { color: var(--fucsia-texto); font-weight: 600; margin-top: 6px; }
+
+    /* ── Ecosistema IA ── */
+    .eco { margin-top: 44px; background: var(--tinta); color: var(--papel); border-radius: var(--r-l); padding: 22px 22px 18px; overflow: hidden; }
+    .eco-cab { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; font-size: var(--t-0); color: var(--lila-claro); margin-bottom: 8px; }
+    .eco-estado { display: inline-flex; align-items: center; gap: 8px; color: var(--papel); font-weight: 600; }
+    .eco-punto { width: 8px; height: 8px; border-radius: 50%; background: #34D399; box-shadow: 0 0 0 0 rgba(52,211,153,.6); animation: latido 2s infinite; }
+    @keyframes latido { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,.55); } 70% { box-shadow: 0 0 0 8px rgba(52,211,153,0); } 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); } }
+    .eco-rejilla { display: grid; gap: 16px; }
+    @media (min-width: 1000px) { .eco-rejilla { grid-template-columns: 1fr 270px; } }
+    .eco-red { position: relative; border: 1px solid rgba(217,201,230,.14); border-radius: 14px; overflow: hidden; background: radial-gradient(ellipse at 50% 50%, rgba(217,70,239,.08), transparent 70%); }
+    .eco-particulas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .eco-svg { position: relative; width: 100%; height: auto; display: block; }
+    .eco-panel { display: grid; gap: 12px; align-content: start; }
+    .eco-panel > * { border: 1px solid rgba(217,201,230,.14); border-radius: 14px; padding: 14px 16px; }
+    .eco-kpis { display: grid; gap: 10px; }
+    .eco-kpis div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: .8125rem; color: var(--lila-claro); }
+    .eco-kpis strong { color: var(--papel); font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .eco-anillo { display: flex; align-items: center; gap: 14px; }
+    .eco-anillo svg { width: 64px; height: 64px; flex: none; }
+    .eco-anillo #anillo { transition: stroke-dashoffset 1.2s ease; }
+    .eco-anillo strong { display: block; font-size: 1.25rem; letter-spacing: -0.02em; }
+    .eco-anillo span { font-size: .8125rem; color: var(--lila-claro); }
+    .eco-pipeline { list-style: none; display: grid; gap: 8px; font-size: .8125rem; color: var(--lila-claro); }
+    .eco-pipeline li { display: flex; gap: 10px; align-items: center; transition: color .3s ease; }
+    .eco-pipeline li::before { content: ""; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid rgba(217,201,230,.35); flex: none; transition: all .3s ease; }
+    .eco-pipeline li.hecho { color: var(--papel); }
+    .eco-pipeline li.hecho::before { background: #D946EF; border-color: #D946EF; box-shadow: inset 0 0 0 3px var(--tinta); }
+    .eco-pipeline li.activo { color: var(--papel); }
+    .eco-pipeline li.activo::before { border-color: #F0ABFC; border-top-color: transparent; animation: girar 1s linear infinite; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+    .eco-svg text { font-family: 'Schibsted Grotesk', system-ui, sans-serif; fill: #FBFAFC; }
+    .eco-log { border-top: 1px solid rgba(217,201,230,.18); margin-top: 6px; padding-top: 12px; height: 132px; overflow: hidden; position: relative; }
+    .eco-log::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 36px; background: linear-gradient(transparent, var(--tinta)); }
+    .eco-log ol { list-style: none; display: grid; gap: 6px; font-size: .875rem; }
+    .eco-log li { display: grid; grid-template-columns: 3.4em 12.5em 1fr; gap: 12px; color: var(--lila-claro); animation: entraLog .35s ease both; }
+    .eco-log li b { color: var(--papel); font-weight: 600; }
+    .eco-log li .eco-humano { color: #F0ABFC; }
+    @keyframes entraLog { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+    @media (max-width: 640px) {
+      .eco-red { display: none; }
+      .eco-log { height: 220px; }
+      .eco-log li { grid-template-columns: 3.2em 1fr; }
+      .eco-log li .eco-agente { grid-column: 2; }
+      .eco-log li span:last-child { grid-column: 2; }
+    }
+    @media (prefers-reduced-motion: reduce) { .eco-punto, .eco-log li, .eco-pipeline li.activo::before { animation: none; } }
+
+    /* ── Casos ── */
+    .casos { background: #fff; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+    .caso { display: grid; gap: 24px; margin-top: 48px; padding-top: 36px; border-top: 1px solid var(--linea); }
+    @media (min-width: 900px) { .caso { grid-template-columns: 1.1fr 0.9fr; column-gap: 64px; } .caso-fuente { grid-column: 1 / -1; } }
+    .caso-sector { color: var(--fucsia-texto); font-weight: 600; font-size: var(--t-0); }
+    .caso h3 { font-size: var(--t-3); letter-spacing: -0.02em; margin-top: 8px; max-width: 26ch; }
+    .caso-texto > p:last-child { color: var(--pizarra); margin-top: 12px; max-width: 54ch; }
+    .caso-cifras { display: grid; gap: 0; align-content: start; }
+    .caso-cifras div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--linea); }
+    .caso-cifras div:first-child { border-top: 2px solid var(--tinta); }
+    .caso-cifras dt { color: var(--pizarra); font-size: .95rem; }
+    .caso-cifras dd { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; white-space: nowrap; }
+    .caso-fuente { font-size: .8125rem; color: var(--pizarra); }
+
+    /* ── FAQ ── */
+    .faq-rejilla { display: grid; gap: 32px; }
+    @media (min-width: 900px) { .faq-rejilla { grid-template-columns: 0.7fr 1.3fr; gap: 72px; } }
+    .faq-lista details { border-bottom: 1px solid var(--linea); }
+    .faq-lista details:first-child { border-top: 1px solid var(--linea); }
+    .faq-lista summary { list-style: none; cursor: pointer; padding: 20px 36px 20px 0; font-weight: 600; font-size: var(--t-2); position: relative; }
+    .faq-lista summary::-webkit-details-marker { display: none; }
+    .faq-lista summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-size: 1.6rem; font-weight: 400; color: var(--fucsia-texto); transition: transform .2s ease; }
+    .faq-lista details[open] summary::after { transform: rotate(45deg); }
+    .faq-lista details p { color: var(--pizarra); padding: 0 0 22px; max-width: 62ch; }
+
     /* ── Servicios ── */
     .servicios { background: var(--tinta); color: var(--papel); }
     .servicios h2 { color: var(--papel); }
@@ -267,6 +348,7 @@
       <nav class="nav" aria-label="Principal">
         <a href="#servicios">Servicios</a>
                 <a href="#metodo">Cómo trabajamos</a>
+        <a href="#resultados">Resultados</a>
         <a href="#quien">Quién lidera</a>
         <a href="#contacto" class="boton boton-principal">Pedir diagnóstico</a>
       </nav>
@@ -308,11 +390,72 @@
       </div>
     </section>
 
+    <!-- Caminos -->
+    <nav class="caminos" aria-label="Elige tu tipo de negocio">
+      <div class="contenedor caminos-rejilla">
+        <a href="#contacto" class="camino" data-camino="local">
+          <span class="camino-titulo">Tengo un negocio de servicios</span>
+          <span class="camino-texto">Clínicas, reformas, instaladores, centros de estética. Quieres más citas y presupuestos, y responder antes que tu competencia.</span>
+          <span class="camino-accion">Pedir diagnóstico de captación</span>
+        </a>
+        <a href="auditoria-medicion.html" class="camino" data-camino="ecommerce">
+          <span class="camino-titulo">Tengo una tienda online</span>
+          <span class="camino-texto">Shopify, WooCommerce o PrestaShop. Quieres saber qué canal te deja margen y si tus anuncios cuentan bien las ventas.</span>
+          <span class="camino-accion">Ver la auditoría de medición</span>
+        </a>
+      </div>
+    </nav>
+
     <!-- Método -->
     <section class="banda metodo" id="metodo">
       <div class="contenedor">
         <h2>Datos, IA y una persona que decide.</h2>
-        <p class="entradilla">Cada decisión sobre tu inversión pasa por tres capas. La IA acelera el análisis; la estrategia y la responsabilidad son humanas.</p>
+        <p class="entradilla">Conectamos tus fuentes de datos a un orquestador y a agentes de IA especializados que trabajan cada día sobre tu cuenta. Ellos detectan; un estratega decide.</p>
+
+        <figure class="eco" aria-label="Representación del sistema de agentes de IA de Gogoa">
+          <div class="eco-cab">
+            <span class="eco-estado"><span class="eco-punto" aria-hidden="true"></span>Sistema activo</span>
+            <span class="eco-nota">Representación del sistema que usamos con cada cliente</span>
+          </div>
+          <div class="eco-rejilla">
+          <div class="eco-red">
+          <canvas class="eco-particulas" aria-hidden="true"></canvas>
+          <svg class="eco-svg" viewBox="0 0 960 420" role="img" aria-label="Fuentes de datos conectadas a un orquestador que reparte tareas entre cinco agentes de IA">
+            <defs>
+              <radialGradient id="ecoBrillo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#D946EF" stop-opacity=".45"/>
+                <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <g id="ecoRutas" fill="none" stroke="rgba(217,201,230,.16)" stroke-width="1.5"></g>
+            <g id="ecoPaquetes"></g>
+            <g id="ecoNodos"></g>
+          </svg>
+          </div>
+          <aside class="eco-panel" aria-hidden="true">
+            <div class="eco-kpis">
+              <div><span>Señales revisadas hoy</span><strong id="kpiSenales">1204</strong></div>
+              <div><span>Alertas abiertas</span><strong id="kpiAlertas">3</strong></div>
+              <div><span>Pendientes de aprobar</span><strong id="kpiPend">2</strong></div>
+            </div>
+            <div class="eco-anillo">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(217,201,230,.14)" stroke-width="9"/><circle id="anillo" cx="60" cy="60" r="50" fill="none" stroke="#D946EF" stroke-width="9" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="90" transform="rotate(-90 60 60)"/></svg>
+              <div><strong id="anilloTxt">71 %</strong><span>del ciclo diario completado</span></div>
+            </div>
+            <ol class="eco-pipeline" id="ecoPipeline">
+              <li>Recoger datos de las plataformas</li>
+              <li>Cruzar fuentes y detectar desvíos</li>
+              <li>Priorizar por impacto</li>
+              <li>Proponer cambios</li>
+              <li>Aprobación del estratega</li>
+            </ol>
+          </aside>
+          </div>
+          <div class="eco-log" aria-live="off">
+            <ol id="ecoLog"></ol>
+          </div>
+        </figure>
+
         <div class="metodo-rejilla">
           <div class="capa">
             <h3>Datos que cuadran</h3>
@@ -320,7 +463,7 @@
           </div>
           <div class="capa capa-ia">
             <h3>Agentes de IA propios</h3>
-            <p>Revisan tus campañas, tu web y tu medición, y nos señalan caídas, fallos y oportunidades ordenados por impacto. Así nada importante se queda sin mirar.</p>
+            <p>Revisan tus campañas, tu web, tus conversaciones y tu medición, y nos señalan caídas, fallos y oportunidades ordenados por impacto.</p>
           </div>
           <div class="capa">
             <h3>Criterio senior</h3>
@@ -363,6 +506,42 @@
       </div>
     </section>
 
+    <!-- Resultados -->
+    <section class="banda casos" id="resultados">
+      <div class="contenedor">
+        <h2>Resultados de clientes reales.</h2>
+        <p class="entradilla">Datos sacados directamente de las cuentas publicitarias. Mostramos el sector y no el nombre, por confidencialidad.</p>
+
+        <article class="caso">
+          <div class="caso-texto">
+            <p class="caso-sector">Fabricante de mobiliario infantil y juvenil</p>
+            <h3>Más de 5.000 contactos en diez meses, a 1,45 € de media.</h3>
+            <p>Combinamos campañas de captación por zona con formularios de cualificación en Meta, y medimos el coste de cada tipo de contacto para decidir dónde poner la inversión.</p>
+          </div>
+          <dl class="caso-cifras">
+            <div><dt>Contactos</dt><dd>5.127</dd></div>
+            <div><dt>Coste medio por contacto</dt><dd>1,45 €</dd></div>
+            <div><dt>Con formulario de cualificación</dt><dd>0,89 €</dd></div>
+          </dl>
+          <p class="caso-fuente">Fuente: Meta Ads, enero a octubre de 2026.</p>
+        </article>
+
+        <article class="caso">
+          <div class="caso-texto">
+            <p class="caso-sector">Tienda de descanso y sofás</p>
+            <h3>De cero contactos medidos a 480 en un mes.</h3>
+            <p>En septiembre, las campañas llevaban tráfico a la web sin registrar ni ventas ni contactos. A finales de octubre reestructuramos la cuenta hacia captación con formulario, con seguimiento de cada contacto en una hoja compartida con el cliente.</p>
+          </div>
+          <dl class="caso-cifras">
+            <div><dt>Contactos en noviembre</dt><dd>480</dd></div>
+            <div><dt>Coste por contacto</dt><dd>2,16 €</dd></div>
+            <div><dt>Contactos medidos en septiembre</dt><dd>0</dd></div>
+          </dl>
+          <p class="caso-fuente">Fuente: Meta Ads, septiembre a noviembre de 2026.</p>
+        </article>
+      </div>
+    </section>
+
     <!-- Diagnóstico -->
     <section class="banda" id="diagnostico">
       <div class="contenedor diagnostico-rejilla">
@@ -401,6 +580,39 @@
             </ul>
             <p style="margin-top:14px;">Esa trayectoria es anterior a Gogoa; estas marcas no son clientes de la agencia. Hoy dirige la estrategia de cada cuenta y coordina a la especialista en diseño y producción creativa y a los agentes de IA que analizan los datos de cada cliente.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas -->
+    <section class="banda faq" id="preguntas">
+      <div class="contenedor faq-rejilla">
+        <h2>Preguntas frecuentes.</h2>
+        <div class="faq-lista">
+          <details>
+            <summary>¿Cuánto cuesta trabajar con Gogoa?</summary>
+            <p>Cada propuesta se define después del diagnóstico, según los canales, el volumen de campañas y si incluye medición, creatividades o el asistente de WhatsApp. Recibes un precio mensual cerrado y por escrito, sin costes ocultos.</p>
+          </details>
+          <details>
+            <summary>¿Hay permanencia?</summary>
+            <p>No. Trabajamos mes a mes. Si dejamos de aportarte valor, puedes parar cuando quieras y las cuentas publicitarias siguen siendo tuyas.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tengo que invertir en anuncios?</summary>
+            <p>Depende del sector, la zona y el ticket de lo que vendes. En el diagnóstico te decimos con qué presupuesto tiene sentido empezar y qué resultados son razonables con él, antes de que inviertas nada.</p>
+          </details>
+          <details>
+            <summary>¿Cuándo empiezo a ver resultados?</summary>
+            <p>Las primeras señales suelen llegar en las primeras semanas. La optimización de verdad llega cuando hay datos suficientes para decidir, normalmente a partir del segundo mes.</p>
+          </details>
+          <details>
+            <summary>¿Qué hace exactamente la IA?</summary>
+            <p>Nuestros agentes revisan cada día las cuentas publicitarias, la web, la medición y las conversaciones, y detectan caídas, gastos sin retorno y oportunidades. No toman decisiones solos: cada cambio lo valida y lo ejecuta un estratega.</p>
+          </details>
+          <details>
+            <summary>¿Trabajáis con mi plataforma?</summary>
+            <p>Sí, con las habituales: Shopify, WooCommerce, PrestaShop y webs a medida, además de Meta Ads, Google Ads, GA4 y WhatsApp Business.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -527,6 +739,144 @@
   </div>
 
   <script>
+    /* Ecosistema de agentes: animación ilustrativa */
+    (function(){
+      const svg = document.querySelector('.eco-svg');
+      const logEl = document.getElementById('ecoLog');
+      if (!logEl) return;
+      const NS = 'http://www.w3.org/2000/svg';
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const fuentes = ['Meta Ads', 'Google Ads', 'GA4', 'Tienda y CRM', 'WhatsApp'];
+      const agentes = ['Medición', 'Campañas', 'Creatividades', 'Conversaciones', 'Informes'];
+      const ys = [50, 130, 210, 290, 370];
+      const C = { x: 480, y: 210 };
+      const rutasG = document.getElementById('ecoRutas'), paqG = document.getElementById('ecoPaquetes'), nodG = document.getElementById('ecoNodos');
+      const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); (p || nodG).appendChild(e); return e; };
+      const rIn = [], rOut = [], nodosAg = [];
+      ys.forEach((y, i) => {
+        rIn.push(el('path', { d: `M178 ${y} C 320 ${y}, 330 ${C.y}, ${C.x - 92} ${C.y}` }, rutasG));
+        rOut.push(el('path', { d: `M${C.x + 92} ${C.y} C 630 ${C.y}, 640 ${y}, 782 ${y}` }, rutasG));
+        const gf = el('g', {}); el('rect', { x: 18, y: y - 21, width: 160, height: 42, rx: 21, fill: 'rgba(251,250,252,.06)', stroke: 'rgba(217,201,230,.28)' }, gf);
+        el('text', { x: 98, y: y + 5, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 500 }, gf).textContent = fuentes[i];
+        const ga = el('g', {}); const r = el('rect', { x: 782, y: y - 21, width: 160, height: 42, rx: 12, fill: 'rgba(251,250,252,.06)', stroke: 'rgba(217,70,239,.45)' }, ga);
+        el('text', { x: 862, y: y - 2, 'text-anchor': 'middle', 'font-size': 10, fill: '#D9C9E6', style: 'fill:#D9C9E6' }, ga).textContent = 'Agente';
+        el('text', { x: 862, y: y + 13, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 600 }, ga).textContent = agentes[i];
+        nodosAg.push(r);
+      });
+      el('circle', { cx: C.x, cy: C.y, r: 120, fill: 'url(#ecoBrillo)' });
+      const centro = el('rect', { x: C.x - 92, y: C.y - 38, width: 184, height: 76, rx: 18, fill: '#D946EF' });
+      el('text', { x: C.x, y: C.y - 4, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 800, style: 'fill:#24132E' }).textContent = 'Orquestador';
+      el('text', { x: C.x, y: C.y + 17, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 500, style: 'fill:#24132E' }).textContent = 'reparte y prioriza';
+
+      const mensajes = [
+        [0, 'GA4 y la tienda no cuadran en 3 pedidos de ayer. Revisando duplicados.'],
+        [1, 'Término de búsqueda con gasto y sin ventas. Propuesta: negativizar.'],
+        [2, 'La versión B supera a la A en clics tras 2.000 impresiones.'],
+        [3, '4 contactos de WhatsApp sin respuesta en 2 h. Aviso enviado.'],
+        [1, 'Frecuencia alta en retargeting. Propuesta: rotar anuncios.'],
+        [0, 'Evento de compra sin valor en 2 pedidos. Revisar etiqueta.'],
+        [4, 'Informe semanal preparado: inversión, contactos y coste por cliente.'],
+        [3, 'Contacto con presupuesto confirmado. Pasa a llamada.'],
+        [1, 'Campaña limitada por presupuesto con buen coste. Propuesta: reasignar.'],
+        [2, 'Señales de cansancio en el vídeo principal. Pedir nueva versión.'],
+        [0, 'Banner de cookies y modo de consentimiento funcionando correctamente.'],
+        [4, 'Resumen del mes listo para revisión.']
+      ];
+      let minuto = 9 * 60 + 2, mi = 0, pendientesHumano = 0;
+      function hora() { minuto += 1 + Math.floor(Math.random() * 4); const h = Math.floor(minuto / 60) % 24, m = minuto % 60; return String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0'); }
+      function linea(agente, texto, humano) {
+        const li = document.createElement('li');
+        li.innerHTML = `<span>${hora()}</span><b class="eco-agente${humano ? ' eco-humano' : ''}">${humano ? 'Estrategia' : 'Agente ' + agente.toLowerCase()}</b><span></span>`;
+        li.lastChild.textContent = texto;
+        logEl.prepend(li);
+        while (logEl.children.length > 8) logEl.lastChild.remove();
+      }
+      function siguienteMensaje() {
+        const [a, t] = mensajes[mi % mensajes.length]; mi++;
+        linea(agentes[a], t, false);
+        pendientesHumano++;
+        if (pendientesHumano >= 3) { pendientesHumano = 0; setTimeout(() => linea('', 'Borja revisa las propuestas y aprueba los cambios.', true), 900); }
+        return a;
+      }
+      /* Panel lateral: contadores, anillo y pipeline */
+      const fmt = n => n.toLocaleString('es-ES');
+      let senales = 1204, alertas = 3, pend = 2, avance = 71, paso = 2;
+      const pipe = [...document.querySelectorAll('#ecoPipeline li')];
+      function pintaPipeline() { pipe.forEach((li, i) => { li.classList.toggle('hecho', i < paso); li.classList.toggle('activo', i === paso); }); }
+      function tickPanel() {
+        senales += 3 + Math.floor(Math.random() * 9);
+        if (Math.random() < .35) alertas = Math.max(1, alertas + (Math.random() < .5 ? -1 : 1));
+        if (Math.random() < .3) pend = Math.max(0, Math.min(5, pend + (Math.random() < .5 ? -1 : 1)));
+        avance = avance >= 99 ? 12 : avance + 1;
+        paso = (paso + 1) % (pipe.length + 1);
+        document.getElementById('kpiSenales').textContent = fmt(senales);
+        document.getElementById('kpiAlertas').textContent = alertas;
+        document.getElementById('kpiPend').textContent = pend;
+        document.getElementById('anilloTxt').textContent = avance + ' %';
+        document.getElementById('anillo').setAttribute('stroke-dashoffset', String(314 - 314 * avance / 100));
+        pintaPipeline();
+      }
+      pintaPipeline();
+
+      if (reduce || !svg) { for (let i = 0; i < 5; i++) siguienteMensaje(); return; }
+
+      /* Partículas de fondo */
+      const cv = document.querySelector('.eco-particulas'), ctx = cv.getContext('2d');
+      let W = 0, H = 0, puntos = [];
+      function medir() {
+        const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
+        W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+        puntos = Array.from({ length: Math.round(W / 14) }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: Math.random() * 1.4 + .4 }));
+      }
+      let animando = false;
+      function dibuja() {
+        if (!animando) return;
+        ctx.clearRect(0, 0, W, H);
+        for (const p of puntos) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1;
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fillStyle = 'rgba(240,171,252,.45)'; ctx.fill();
+        }
+        for (let i = 0; i < puntos.length; i++) for (let j = i + 1; j < puntos.length; j++) {
+          const a = puntos[i], b = puntos[j], dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
+          if (d2 < 4200) { ctx.strokeStyle = `rgba(217,70,239,${.16 * (1 - d2 / 4200)})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+        }
+        requestAnimationFrame(dibuja);
+      }
+      medir(); window.addEventListener('resize', medir);
+
+      function paquete(path, dur, color, alFinal) {
+        const c = el('circle', { r: 4, fill: color }, paqG);
+        const L = path.getTotalLength(); const t0 = performance.now();
+        (function paso(t) {
+          const k = Math.min(1, (t - t0) / dur), pt = path.getPointAtLength(L * k);
+          c.setAttribute('cx', pt.x); c.setAttribute('cy', pt.y);
+          if (k < 1) requestAnimationFrame(paso); else { c.remove(); alFinal && alFinal(); }
+        })(t0);
+      }
+      function pulso(r) { r.setAttribute('fill', 'rgba(217,70,239,.32)'); setTimeout(() => r.setAttribute('fill', 'rgba(251,250,252,.06)'), 700); }
+      function ciclo() {
+        if (document.hidden) return;
+        const [a] = mensajes[mi % mensajes.length];
+        const f = Math.floor(Math.random() * 5);
+        paquete(rIn[f], 1100, '#F0ABFC', () => {
+          centro.setAttribute('fill', '#E879F9'); setTimeout(() => centro.setAttribute('fill', '#D946EF'), 250);
+          paquete(rOut[a], 1000, '#D946EF', () => { pulso(nodosAg[a]); siguienteMensaje(); });
+        });
+        // tráfico de fondo
+        paquete(rIn[(f + 2) % 5], 1400, 'rgba(217,201,230,.55)');
+      }
+      let activo = null;
+      const io = new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting && !activo) { ciclo(); activo = setInterval(() => { ciclo(); tickPanel(); }, 2400); animando = true; requestAnimationFrame(dibuja); }
+        else if (!e.isIntersecting && activo) { clearInterval(activo); activo = null; animando = false; }
+      }), { threshold: 0.2 });
+      siguienteMensaje(); siguienteMensaje();
+      io.observe(svg.closest('.eco'));
+    })();
+  </script>
+
+  <script>
     /* Cabecera: borde al hacer scroll */
     (function(){
       const cab = document.getElementById('cabecera');
@@ -633,6 +983,11 @@
       submitBtn.textContent = oldText;
     }
     document.getElementById('leadForm').addEventListener('submit', (e) => { e.preventDefault(); handleFormSubmit(e.target); });
+
+    /* Clic en los caminos de entrada */
+    document.querySelectorAll('[data-camino]').forEach(a => a.addEventListener('click', () => {
+      if (typeof gtag !== 'undefined') gtag('event', 'camino_click', { camino: a.dataset.camino });
+    }));
 
     /* Conversión: clic en cualquier enlace de WhatsApp */
     document.querySelectorAll('a[href*="wa.me"]').forEach(a => {
