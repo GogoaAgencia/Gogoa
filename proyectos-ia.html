@@ -358,6 +358,12 @@
     .rejilla-4 { display: grid; gap: 32px; margin-top: 52px; }
     @media (min-width: 640px) { .rejilla-4 { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 1000px) { .rejilla-4 { grid-template-columns: repeat(4, 1fr); } }
+    .catalogo { display: grid; margin-top: 52px; border-top: 2px solid var(--tinta); }
+    @media (min-width: 760px) { .catalogo { grid-template-columns: 1fr 1fr; } .catalogo .pieza:nth-child(odd) { border-right: 1px solid var(--linea); } }
+    .pieza { padding: 30px 32px 30px 0; border-bottom: 1px solid var(--linea); }
+    @media (min-width: 760px) { .pieza:nth-child(even) { padding-left: 40px; } }
+    .pieza h3 { font-size: var(--t-3); letter-spacing: -0.02em; }
+    .pieza p { color: var(--pizarra); margin-top: 10px; max-width: 46ch; }
     .sectores { display: grid; gap: 16px; margin-top: 44px; }
     @media (min-width: 700px) { .sectores { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 1000px) { .sectores { grid-template-columns: repeat(3, 1fr); } }
@@ -430,14 +436,17 @@
 
     <section class="banda metodo" id="que-hacemos">
       <div class="contenedor">
-        <h2>Los datos ya los tienes. Lo difícil es mirarlos a tiempo.</h2>
-        <p class="entradilla">Ventas, facturas, web y hojas de Excel: cada programa da una cifra distinta, alguien pasa horas copiándolas y los problemas se descubren a final de mes. Esto es lo que construimos para evitarlo.</p>
-        <div class="rejilla-4">
-          <div class="capa"><h3>Informes que se hacen solos</h3><p>Cada lunes, un resumen claro de ventas, cobros y gastos: qué ha pasado y qué conviene hacer.</p></div>
-          <div class="capa capa-ia"><h3>Avisos cuando algo falla</h3><p>Un mensaje en tu móvil si caen las ventas, falla un cobro o se acaba el stock.</p></div>
-          <div class="capa"><h3>Atención a clientes</h3><p>Un asistente responde por WhatsApp o email las preguntas de siempre y te pasa los clientes interesados.</p></div>
-          <div class="capa"><h3>Respuestas para tu equipo</h3><p>Tu equipo pregunta y el asistente responde con vuestros documentos, tarifas y procesos.</p></div>
+        <h2>Qué podemos construir.</h2>
+        <p class="entradilla">Ventas, facturas, web y hojas de Excel: cada programa da una cifra distinta, alguien pasa horas copiándolas y los problemas se descubren a final de mes. Esto es lo que construimos para cambiarlo.</p>
+        <div class="catalogo">
+          <div class="pieza"><h3>Informes que se hacen solos</h3><p>Cada lunes, un resumen claro de ventas, cobros y gastos: qué ha pasado y qué conviene hacer.</p></div>
+          <div class="pieza"><h3>Avisos cuando algo falla</h3><p>Un mensaje en tu móvil si caen las ventas, falla un cobro, se acaba el stock o la web deja de registrar pedidos.</p></div>
+          <div class="pieza"><h3>Asistentes de IA</h3><p>Responden a tus clientes por WhatsApp o email, o a tu equipo con vuestros documentos, tarifas y procesos.</p></div>
+          <div class="pieza"><h3>Automatizaciones</h3><p>Flujos que pasan datos de un programa a otro sin copiar a mano: pedidos, facturas, presupuestos o formularios.</p></div>
+          <div class="pieza"><h3>Herramientas internas</h3><p>Pequeñas aplicaciones web a medida para lo que tu programa de gestión no cubre: un panel, un registro, una calculadora.</p></div>
+          <div class="pieza"><h3>Conexión de la IA con tus sistemas</h3><p>Tu ERP, tu CRM o tus hojas de cálculo conectados a la IA, para que trabaje con tus datos reales y no con suposiciones.</p></div>
         </div>
+        <p class="nota-ejemplos" style="margin-top:28px">¿Tienes otra idea? Cuéntanosla. Muchos proyectos que hace pocos años eran caros hoy son viables para una pyme.</p>
       </div>
     </section>
 
