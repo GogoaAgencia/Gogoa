@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#24132E">
   <!-- Consentimiento + Consent Mode v2: debe ir antes de cualquier etiqueta -->
   <script src="consent.js"></script>
-  <title>Gogoa · Marketing de captación con datos e IA</title>
-  <meta name="description" content="Agencia de marketing de captación impulsada por datos e IA. Conectamos anuncios, web y WhatsApp, medimos cada paso y usamos IA para decidir dónde invertir.">
-  <meta property="og:title" content="Gogoa · Más clientes, con datos e IA detrás de cada decisión">
-  <meta property="og:description" content="Marketing de captación impulsado por datos e IA, liderado por un estratega senior. Sin permanencia.">
+  <title>Gogoa · Marketing de captación y proyectos de IA a medida</title>
+  <meta name="description" content="Agencia de marketing de captación y proyectos de datos e IA a medida. Llevamos tus anuncios, web y WhatsApp medidos paso a paso, o automatizamos los informes y avisos de tu empresa.">
+  <meta property="og:title" content="Gogoa · Más clientes y mejores decisiones, con datos e IA">
+  <meta property="og:description" content="Marketing de captación y proyectos de datos e IA a medida, liderados por un estratega senior.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2324132E'/%3E%3Ccircle cx='72' cy='72' r='11' fill='%23D946EF'/%3E%3Ctext x='42' y='70' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='800' font-size='62' fill='white'%3Eg%3C/text%3E%3C/svg%3E">
@@ -146,7 +146,7 @@
     /* ── Caminos ── */
     .caminos { padding: 0 0 24px; }
     .caminos-rejilla { display: grid; gap: 16px; }
-    @media (min-width: 820px) { .caminos-rejilla { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 820px) { .caminos-rejilla { grid-template-columns: repeat(3, 1fr); } }
     .camino { display: grid; gap: 8px; padding: 26px 28px; border: 1.5px solid var(--linea); border-radius: var(--r-l); text-decoration: none; color: var(--tinta); background: #fff; transition: border-color .15s ease; }
     .camino:hover { border-color: var(--tinta); }
     .camino-titulo { font-weight: 700; font-size: var(--t-3); letter-spacing: -0.02em; line-height: 1.2; }
@@ -212,6 +212,17 @@
     .caso-cifras dt { color: var(--pizarra); font-size: .95rem; }
     .caso-cifras dd { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; white-space: nowrap; }
     .caso-fuente { font-size: .8125rem; color: var(--pizarra); }
+
+    /* ── Proyectos de IA (resumen en la portada) ── */
+    .ia-rejilla { display: grid; gap: 40px; margin-top: 52px; }
+    @media (min-width: 960px) { .ia-rejilla { grid-template-columns: 1.2fr 0.8fr; gap: 72px; align-items: start; } }
+    .ia-tipos { display: grid; gap: 28px; }
+    @media (min-width: 640px) { .ia-tipos { grid-template-columns: 1fr 1fr; } }
+    .ia-destacado { background: var(--tinta); color: var(--papel); border-radius: var(--r-l); padding: 30px 28px; }
+    .ia-destacado .caso-sector { color: #F0ABFC; }
+    .ia-destacado h3 { font-size: var(--t-3); letter-spacing: -0.02em; margin-top: 8px; }
+    .ia-destacado p { color: var(--lila-claro); margin-top: 12px; }
+    .ia-destacado .boton { margin-top: 24px; }
 
     /* ── FAQ ── */
     .faq-rejilla { display: grid; gap: 32px; }
@@ -346,8 +357,8 @@
     <div class="contenedor">
       <a href="#" class="marca" aria-label="Gogoa, inicio">gogoa</a>
       <nav class="nav" aria-label="Principal">
-        <a href="#servicios">Servicios</a>
-                <a href="#metodo">Cómo trabajamos</a>
+        <a href="#servicios">Agencia</a>
+        <a href="proyectos-ia.html">Proyectos de IA</a>
         <a href="#resultados">Resultados</a>
         <a href="#quien">Quién lidera</a>
         <a href="#contacto" class="boton boton-principal">Solicitar sesión</a>
@@ -360,8 +371,8 @@
     <section class="hero">
       <div class="contenedor hero-rejilla">
         <div>
-          <h1>Más clientes, con datos e IA detrás de cada decisión.</h1>
-          <p class="entradilla">Conectamos tus anuncios, tu web y tu WhatsApp, medimos cada paso y usamos IA para analizar los resultados y decidir dónde invertir. Para clínicas, reformas, instaladores, servicios y tiendas online.</p>
+          <h1>Más clientes y mejores decisiones, con datos e IA.</h1>
+          <p class="entradilla">Dos formas de trabajar con nosotros: llevamos tu captación, con anuncios, web y WhatsApp medidos paso a paso, o construimos proyectos de datos e IA a medida para que tu empresa trabaje con menos horas de informes y más avisos a tiempo.</p>
           <div class="hero-acciones">
             <a href="#contacto" class="boton boton-principal">Solicitar sesión de estrategia</a>
             <button type="button" id="ctaEarlyWa" class="boton boton-wa">
@@ -402,6 +413,11 @@
           <span class="camino-titulo">Tengo una tienda online</span>
           <span class="camino-texto">Shopify, WooCommerce o PrestaShop. Quieres saber qué canal te deja margen y si tus anuncios cuentan bien las ventas.</span>
           <span class="camino-accion">Ver la auditoría de medición</span>
+        </a>
+        <a href="proyectos-ia.html" class="camino" data-camino="ia">
+          <span class="camino-titulo">Quiero automatizar tareas con IA</span>
+          <span class="camino-texto">Informes que se hacen solos, avisos cuando algo falla y asistentes que responden por ti. Para cualquier pyme, no solo para marketing.</span>
+          <span class="camino-accion">Ver proyectos de datos e IA</span>
         </a>
       </div>
     </nav>
@@ -506,6 +522,28 @@
       </div>
     </section>
 
+    <!-- Proyectos de IA -->
+    <section class="banda" id="proyectos-ia">
+      <div class="contenedor">
+        <h2>Y si lo que te quita tiempo no es captar clientes, lo automatizamos.</h2>
+        <p class="entradilla">Proyectos de datos e IA a medida para pymes, con precio cerrado antes de empezar. El mismo método que usamos en la agencia, aplicado a ventas, cobros, stock o atención al cliente.</p>
+        <div class="ia-rejilla">
+          <div class="ia-tipos">
+            <div class="capa"><h3>Informes que se hacen solos</h3><p>Cada lunes, un resumen claro de ventas, cobros y gastos: qué ha pasado y qué conviene hacer.</p></div>
+            <div class="capa capa-ia"><h3>Avisos cuando algo falla</h3><p>Un mensaje en tu móvil si caen las ventas, falla un cobro o se acaba el stock.</p></div>
+            <div class="capa"><h3>Atención a clientes</h3><p>Un asistente responde por WhatsApp o email las preguntas de siempre y te pasa los clientes interesados.</p></div>
+            <div class="capa"><h3>Respuestas para tu equipo</h3><p>Tu equipo pregunta y el asistente responde con vuestros documentos, tarifas y procesos.</p></div>
+          </div>
+          <div class="ia-destacado">
+            <p class="caso-sector">Nuestro propio sistema</p>
+            <h3>La revisión semanal de 8 cuentas pasa de 4 horas a 15 minutos.</h3>
+            <p>Lo construimos primero para nosotros: reúne los datos de todos los clientes, avisa cada día si algo falla y prepara cada lunes las decisiones de la semana.</p>
+            <a href="proyectos-ia.html" class="boton boton-principal">Ver proyectos de datos e IA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Resultados -->
     <section class="banda casos" id="resultados">
       <div class="contenedor">
@@ -539,6 +577,20 @@
             <div><dt>Inversión en anuncios</dt><dd>1.275 €</dd></div>
           </dl>
           <p class="caso-fuente">Fuente: Meta Ads y registro de ventas del cliente, del 30 de octubre al 5 de diciembre de 2026. A las ventas sin importe anotado se les aplica el ticket medio de las que sí lo tienen (360 €).</p>
+        </article>
+
+        <article class="caso">
+          <div class="caso-texto">
+            <p class="caso-sector">Tienda online de muebles</p>
+            <h3>Las ventas vuelven a medirse y las campañas nuevas devuelven 9,14 € por cada euro invertido.</h3>
+            <p>Los informes llevaban 14 días sin registrar ventas y la facturación caía sin explicación. Reparamos la medición, encontramos la causa (faltaban los pedidos de muebles grandes) y lanzamos dos campañas centradas en ellos.</p>
+          </div>
+          <dl class="caso-cifras">
+            <div><dt>Días sin registrar ventas, corregidos</dt><dd>14</dd></div>
+            <div><dt>Pedido medio en la caída (antes 431 €)</dt><dd>164 €</dd></div>
+            <div><dt>ROAS de las campañas nuevas</dt><dd>9,14</dd></div>
+          </dl>
+          <p class="caso-fuente">Fuente: Google Ads, Analytics y tienda online del cliente, diciembre de 2026.</p>
         </article>
       </div>
     </section>
@@ -611,6 +663,10 @@
             <p>Nuestros agentes revisan cada día las cuentas publicitarias, la web, la medición y las conversaciones, y detectan caídas, gastos sin retorno y oportunidades. No toman decisiones solos: cada cambio lo valida y lo ejecuta un estratega.</p>
           </details>
           <details>
+            <summary>¿Hacéis proyectos de IA que no sean de marketing?</summary>
+            <p>Sí. Construimos informes automáticos, avisos y asistentes para ventas, cobros, stock o atención al cliente, con precio cerrado antes de empezar. <a href="proyectos-ia.html">Ver proyectos de datos e IA</a>.</p>
+          </details>
+          <details>
             <summary>¿Trabajáis con mi plataforma?</summary>
             <p>Sí, con las habituales: Shopify, WooCommerce, PrestaShop y webs a medida, además de Meta Ads, Google Ads, GA4 y WhatsApp Business.</p>
           </details>
@@ -652,6 +708,15 @@
                 <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
                 <input id="email" name="email" type="email" required autocomplete="email" placeholder="maria@minegocio.es">
               </div>
+              <div class="campo campo-ancho">
+                <label for="interes">¿Qué te interesa?</label>
+                <select id="interes" name="interes">
+                  <option>Captar más clientes (anuncios, web y WhatsApp)</option>
+                  <option>Medir mejor mi negocio (auditoría y analítica)</option>
+                  <option>Un proyecto de datos o IA a medida</option>
+                  <option>Aún no lo sé</option>
+                </select>
+              </div>
               <div class="campo">
                 <label for="facturacion">Facturación mensual</label>
                 <select id="facturacion" name="facturacion">
@@ -690,9 +755,10 @@
       <div class="pie-rejilla">
         <div>
           <a href="#" class="marca">gogoa</a>
-          <p>Marketing de captación impulsado por datos e IA.</p>
+          <p>Marketing de captación y proyectos de datos e IA a medida.</p>
         </div>
         <ul>
+          <li><a href="proyectos-ia.html">Proyectos de datos e IA</a></li>
           <li><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a></li>
           <li><a href="https://wa.me/34618792084" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="https://instagram.com/gogoa.es" target="_blank" rel="noopener">Instagram</a></li>
@@ -730,7 +796,7 @@
   <div id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitulo">
     <div class="wa-modal-caja">
       <h3 id="waModalTitulo">Antes de abrir WhatsApp</h3>
-      <p>Este chat es para hablar de <strong>captar más clientes o medir mejor tu negocio</strong>: anuncios, web, WhatsApp y analítica. Si es lo que buscas, adelante.</p>
+      <p>Este chat es para hablar de <strong>captar más clientes, medir mejor tu negocio o un proyecto de datos e IA</strong>. Si es lo que buscas, adelante.</p>
       <a href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20montar%20un%20sistema%20de%20captaci%C3%B3n%20para%20mi%20negocio" target="_blank" rel="noopener" id="waConfirm">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
         Sí, abrir WhatsApp
