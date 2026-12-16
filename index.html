@@ -6,10 +6,12 @@
   <meta name="theme-color" content="#24132E">
   <!-- Consentimiento + Consent Mode v2: debe ir antes de cualquier etiqueta -->
   <script src="consent.js"></script>
-  <title>Gogoa · Software a medida con IA y captación de clientes</title>
-  <meta name="description" content="Software a medida con IA para empresas: herramientas internas, portales y automatizaciones conectadas a tus sistemas. Y captación de clientes con anuncios, web y WhatsApp medidos paso a paso.">
-  <meta property="og:title" content="Gogoa · Software a medida, con IA, para el trabajo que hoy se hace a mano">
-  <meta property="og:description" content="Software a medida con IA y marketing de captación, liderados por un estratega senior.">
+  <title>Gogoa · Software a medida con IA para empresas</title>
+  <meta name="description" content="Herramientas internas, portales de clientes, automatizaciones y agentes de IA a medida para tu empresa, conectados a los sistemas que ya usáis. Alcance y precio cerrados antes de empezar.">
+  <link rel="canonical" href="https://www.gogoa.es/">
+  <meta property="og:title" content="Software a medida, con IA, para el trabajo que hoy se hace a mano">
+  <meta property="og:description" content="Software a medida con IA para empresas, diseñado, construido y mantenido sin intermediarios.">
+  <meta property="og:url" content="https://www.gogoa.es/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2324132E'/%3E%3Ccircle cx='72' cy='72' r='11' fill='%23D946EF'/%3E%3Ctext x='42' y='70' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='800' font-size='62' fill='white'%3Eg%3C/text%3E%3C/svg%3E">
@@ -213,7 +215,6 @@
     .caso-cifras dd { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; white-space: nowrap; }
     .caso-fuente { font-size: .8125rem; color: var(--pizarra); }
 
-    .resumen-etq { font-size: .75rem; color: var(--fucsia); white-space: nowrap; }
     /* ── Proyectos de IA (resumen en la portada) ── */
     .ia-rejilla { display: grid; gap: 40px; margin-top: 52px; }
     @media (min-width: 960px) { .ia-rejilla { grid-template-columns: 1.2fr 0.8fr; gap: 72px; align-items: start; } }
@@ -349,41 +350,72 @@
     .wa-modal-caja p strong { color: var(--tinta); }
     #waConfirm { margin-bottom: 8px; padding: 15px 18px; }
     #waCancel { width: 100%; color: var(--pizarra); font-weight: 600; padding: 10px; }
+  
+    /* ── Página de proyectos de IA ── */
+    .nav a.activo { color: var(--fucsia-texto); font-weight: 700; }
+    .resumen-etq { font-size: .75rem; color: var(--fucsia); white-space: nowrap; }
+    .rejilla-4 { display: grid; gap: 32px; margin-top: 52px; }
+    @media (min-width: 640px) { .rejilla-4 { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1000px) { .rejilla-4 { grid-template-columns: repeat(4, 1fr); } }
+    .catalogo { display: grid; margin-top: 52px; border-top: 2px solid var(--tinta); }
+    @media (min-width: 760px) { .catalogo { grid-template-columns: 1fr 1fr; } .catalogo .pieza:nth-child(odd) { border-right: 1px solid var(--linea); } }
+    .pieza { padding: 30px 32px 30px 0; border-bottom: 1px solid var(--linea); }
+    @media (min-width: 760px) { .pieza:nth-child(even) { padding-left: 40px; } }
+    .pieza h3 { font-size: var(--t-3); letter-spacing: -0.02em; }
+    .pieza p { color: var(--pizarra); margin-top: 10px; max-width: 46ch; }
+    .sectores { display: grid; gap: 16px; margin-top: 44px; }
+    @media (min-width: 700px) { .sectores { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1000px) { .sectores { grid-template-columns: repeat(3, 1fr); } }
+    .sector { background: #fff; border: 1.5px solid var(--linea); border-radius: var(--r-l); padding: 24px 26px; }
+    .sector p { color: var(--pizarra); margin-top: 8px; }
+    .nota-ejemplos { margin-top: 18px; font-size: var(--t-0); color: var(--pizarra); }
+    .compromisos { list-style: none; display: grid; gap: 0; margin-top: 44px; border-top: 1px solid rgba(217,201,230,.22); }
+    @media (min-width: 900px) { .compromisos { grid-template-columns: repeat(5, 1fr); border-top: 0; gap: 28px; } }
+    .compromisos li { padding: 20px 0; border-bottom: 1px solid rgba(217,201,230,.22); }
+    @media (min-width: 900px) { .compromisos li { border-bottom: 0; border-top: 2px solid var(--fucsia); padding-top: 20px; } }
+    .compromisos strong { display: block; font-size: var(--t-2); color: var(--papel); }
+    .compromisos span { color: var(--lila-claro); font-size: .95rem; }
+    .tamanos { display: grid; gap: 16px; margin-top: 44px; }
+    @media (min-width: 900px) { .tamanos { grid-template-columns: repeat(3, 1fr); } }
+    .tamano { background: var(--niebla); border-radius: var(--r-l); padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+    .tamano p { color: var(--pizarra); }
+    .tamano .ejemplo { margin-top: auto; padding-top: 12px; color: var(--fucsia-texto); font-weight: 600; font-size: .95rem; }
+    .tamano.primero { background: var(--tinta); color: var(--papel); }
+    .tamano.primero p { color: var(--lila-claro); }
+    .tamano.primero .ejemplo { color: #F0ABFC; }
+    .tamano .sello { font-size: var(--t-0); font-weight: 700; color: #F0ABFC; }
+    .letra-pequena { margin-top: 20px; color: var(--pizarra); font-size: .95rem; max-width: 70ch; }
   </style>
 </head>
 <body>
 
   <header class="cabecera" id="cabecera">
     <div class="contenedor">
-      <a href="#" class="marca" aria-label="Gogoa, inicio">gogoa</a>
+      <a href="/" class="marca" aria-label="Gogoa, inicio">gogoa</a>
       <nav class="nav" aria-label="Principal">
-        <a href="proyectos-ia.html">Software a medida</a>
-        <a href="#servicios">Captación</a>
+        <a href="captacion.html">Captación</a>
+        <a href="#que-hacemos">Qué construimos</a>
         <a href="#resultados">Resultados</a>
-        <a href="#quien">Quién lidera</a>
-        <a href="#contacto" class="boton boton-principal">Solicitar sesión</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#contacto" class="boton boton-principal">Cuéntanos tu proyecto</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero">
       <div class="contenedor hero-rejilla">
         <div>
           <h1>Software a medida, con IA, para el trabajo que hoy se hace a mano.</h1>
-          <p class="entradilla">Construimos herramientas internas, portales de clientes y automatizaciones conectadas a los sistemas que ya usáis. Y si lo que necesitas es captar clientes, llevamos tus anuncios, web y WhatsApp medidos paso a paso.</p>
+          <p class="entradilla">Herramientas internas, portales de clientes, automatizaciones y agentes de IA, diseñados para tu empresa y conectados a los sistemas que ya usáis. Una persona senior, del diagnóstico al mantenimiento.</p>
           <div class="hero-acciones">
-            <a href="proyectos-ia.html" class="boton boton-principal">Ver software a medida</a>
-            <button type="button" id="ctaEarlyWa" class="boton boton-wa">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
-              Hablar por WhatsApp
-            </button>
+            <a href="#contacto" class="boton boton-principal">Cuéntanos tu proyecto</a>
+            <a href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20hablar%20de%20un%20proyecto%20de%20software%20a%20medida%20para%20mi%20empresa" target="_blank" rel="noopener" class="boton boton-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg> Hablar por WhatsApp</a>
           </div>
           <ul class="hero-garantias">
-            <li>Dirección senior en cada cuenta</li>
-            <li>Propuesta cerrada por escrito</li>
-            <li>Sin permanencia</li>
+            <li>Precio cerrado antes de empezar</li>
+            <li>El proyecto es tuyo: código y datos</li>
+            <li>Empezamos por un solo proceso</li>
           </ul>
         </div>
 
@@ -401,296 +433,182 @@
       </div>
     </section>
 
-    <!-- Caminos -->
-    <nav class="caminos" aria-label="Elige qué necesitas">
-      <div class="contenedor caminos-rejilla">
-        <a href="proyectos-ia.html" class="camino" data-camino="ia">
-          <span class="camino-titulo">Quiero software a medida</span>
-          <span class="camino-texto">Herramientas internas, portales, automatizaciones y agentes de IA para el trabajo que hoy se hace a mano.</span>
-          <span class="camino-accion">Ver software a medida</span>
-        </a>
-        <a href="#contacto" class="camino" data-camino="local">
-          <span class="camino-titulo">Tengo un negocio de servicios</span>
-          <span class="camino-texto">Clínicas, reformas, instaladores, centros de estética. Quieres más citas y presupuestos, y responder antes que tu competencia.</span>
-          <span class="camino-accion">Solicitar sesión de estrategia</span>
-        </a>
-        <a href="#contacto" class="camino" data-camino="ecommerce">
-          <span class="camino-titulo">Tengo una tienda online</span>
-          <span class="camino-texto">Shopify, WooCommerce o PrestaShop. Quieres saber qué canal te deja margen y si tus anuncios cuentan bien las ventas.</span>
-          <span class="camino-accion">Solicitar sesión de estrategia</span>
-        </a>
-      </div>
-    </nav>
-
-    <!-- Método -->
-    <section class="banda metodo" id="metodo">
+    <section class="banda metodo" id="que-hacemos">
       <div class="contenedor">
-        <h2>Datos, IA y una persona que decide.</h2>
-        <p class="entradilla">Conectamos tus fuentes de datos a un orquestador y a agentes de IA especializados que trabajan cada día sobre tu cuenta. Ellos detectan; un estratega decide.</p>
-
-        <figure class="eco" aria-label="Representación del sistema de agentes de IA de Gogoa">
-          <div class="eco-cab">
-            <span class="eco-estado"><span class="eco-punto" aria-hidden="true"></span>Sistema activo</span>
-            <span class="eco-nota">Representación del sistema que usamos con cada cliente</span>
-          </div>
-          <div class="eco-rejilla">
-          <div class="eco-red">
-          <canvas class="eco-particulas" aria-hidden="true"></canvas>
-          <svg class="eco-svg" viewBox="0 0 960 420" role="img" aria-label="Fuentes de datos conectadas a un orquestador que reparte tareas entre cinco agentes de IA">
-            <defs>
-              <radialGradient id="ecoBrillo" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#D946EF" stop-opacity=".45"/>
-                <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <g id="ecoRutas" fill="none" stroke="rgba(217,201,230,.16)" stroke-width="1.5"></g>
-            <g id="ecoPaquetes"></g>
-            <g id="ecoNodos"></g>
-          </svg>
-          </div>
-          <aside class="eco-panel" aria-hidden="true">
-            <div class="eco-kpis">
-              <div><span>Señales revisadas hoy</span><strong id="kpiSenales">1204</strong></div>
-              <div><span>Alertas abiertas</span><strong id="kpiAlertas">3</strong></div>
-              <div><span>Pendientes de aprobar</span><strong id="kpiPend">2</strong></div>
-            </div>
-            <div class="eco-anillo">
-              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(217,201,230,.14)" stroke-width="9"/><circle id="anillo" cx="60" cy="60" r="50" fill="none" stroke="#D946EF" stroke-width="9" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="90" transform="rotate(-90 60 60)"/></svg>
-              <div><strong id="anilloTxt">71 %</strong><span>del ciclo diario completado</span></div>
-            </div>
-            <ol class="eco-pipeline" id="ecoPipeline">
-              <li>Recoger datos de las plataformas</li>
-              <li>Cruzar fuentes y detectar desvíos</li>
-              <li>Priorizar por impacto</li>
-              <li>Proponer cambios</li>
-              <li>Aprobación del estratega</li>
-            </ol>
-          </aside>
-          </div>
-          <div class="eco-log" aria-live="off">
-            <ol id="ecoLog"></ol>
-          </div>
-        </figure>
-
-        <div class="metodo-rejilla">
-          <div class="capa">
-            <h3>Datos que cuadran</h3>
-            <p>Antes de optimizar nada, comprobamos que la medición es fiable: contactos, ventas y coste por cliente, cruzados con lo que dicen las plataformas.</p>
-          </div>
-          <div class="capa capa-ia">
-            <h3>Agentes de IA propios</h3>
-            <p>Revisan tus campañas, tu web, tus conversaciones y tu medición, y nos señalan caídas, fallos y oportunidades ordenados por impacto.</p>
-          </div>
-          <div class="capa">
-            <h3>Criterio senior</h3>
-            <p>Un estratega con experiencia en marketing y datos desde 2014 decide qué cambiar, lo ejecuta y te lo explica en claro, cada semana.</p>
-          </div>
+        <h2>Qué podemos construir.</h2>
+        <p class="entradilla">Presupuestos que tardan días, pedidos que se copian a mano y clientes que llaman para preguntar por su entrega. Esto es lo que construimos para cambiarlo, conectado a los sistemas que ya usáis.</p>
+        <div class="catalogo">
+          <div class="pieza"><h3>Configuradores y presupuestos</h3><p>El comercial introduce medidas u opciones y el sistema calcula precio, plazo y PDF en minutos.</p></div>
+          <div class="pieza"><h3>Portales de clientes</h3><p>Tus clientes consultan pedidos, estado, facturas y documentación sin llamar ni escribir.</p></div>
+          <div class="pieza"><h3>Pedidos y documentos</h3><p>Los emails y PDF que llegan se leen y se dan de alta solos en tu programa de gestión. Lo dudoso lo revisa una persona.</p></div>
+          <div class="pieza"><h3>Compras, stock y logística</h3><p>Previsión de reposición, rutas de reparto y partes de trabajo desde el móvil.</p></div>
+          <div class="pieza"><h3>Agentes de IA sobre tus datos</h3><p>Informes semanales, cruce de facturas con pedidos y albaranes, y asistentes internos que responden con vuestros documentos y citan la fuente.</p></div>
+          <div class="pieza"><h3>Herramientas internas</h3><p>Aplicaciones web a medida para lo que tu programa de gestión no cubre: un panel, un registro, una calculadora.</p></div>
         </div>
+        <p class="nota-ejemplos" style="margin-top:28px">¿Tienes otra idea? Cuéntanosla. Muchos proyectos que hace pocos años eran caros hoy son viables para una empresa como la tuya.</p>
       </div>
     </section>
 
-    <!-- Servicios -->
-    <section class="servicios banda" id="servicios">
+    <section class="banda quien" id="sectores">
       <div class="contenedor">
-        <h2>Captamos clientes y medimos qué los trae.</h2>
-        <p class="entradilla">Puedes contratar las dos partes o solo la que te falte. Lo que no se mide no se puede mejorar, y lo que se mide sin captar no paga facturas.</p>
-
-        <div class="servicios-rejilla">
-          <div class="grupo">
-            <h3>Captación</h3>
-            <p>Todo lo que hace falta para que un desconocido acabe pidiéndote cita o comprando.</p>
-            <ul>
-              <li><strong>Embudo completo</strong><span>Anuncios, página de aterrizaje y WhatsApp montados y conectados entre sí.</span></li>
-              <li><strong>Meta Ads y Google Ads</strong><span>Creamos y gestionamos tus campañas, con revisión semanal de resultados.</span></li>
-              <li><strong>Páginas que convierten</strong><span>Landings rápidas, pensadas para el móvil y con un único objetivo.</span></li>
-              <li><strong>Asistente de WhatsApp</strong><span>Responde al momento, pregunta lo necesario y te pasa solo los contactos que encajan.</span></li>
-              <li><strong>Creatividades</strong><span>Imagen, vídeo corto y textos. Probamos varias versiones y nos quedamos con la que funciona.</span></li>
-            </ul>
-          </div>
-          <div class="grupo grupo-medicion">
-            <h3>Medición y analítica</h3>
-            <p>Para saber qué te cuesta cada cliente y qué canal te deja margen. Especialmente pensado para ecommerce.</p>
-            <ul>
-              <li><strong>Rentabilidad por canal y producto</strong><span>Cruzamos ventas, inversión y costes para ver qué gana dinero de verdad, no solo qué vende.</span></li>
-              <li><strong>Panel de dirección</strong><span>Un panel con las cifras que importan, actualizado, para decidir sin abrir cinco herramientas.</span></li>
-              <li><strong>Informe semanal</strong><span>Clientes potenciales, inversión y coste por cliente del mes en curso, en un mensaje claro.</span></li>
-            </ul>
-          </div>
+        <h2>Cómo se vería en tu sector.</h2>
+        <div class="sectores">
+          <div class="sector"><h3>Distribuidora</h3><p>Cada lunes, ventas por comercial y facturas pendientes de cobro, sin abrir el ERP.</p></div>
+          <div class="sector"><h3>Clínica o centro de estética</h3><p>Aviso de citas sin confirmar y respuesta por WhatsApp fuera de horario.</p></div>
+          <div class="sector"><h3>Tienda online</h3><p>Alerta si un producto que se vende bien se queda sin stock o la web deja de registrar ventas.</p></div>
+          <div class="sector"><h3>Gestoría o despacho</h3><p>Un asistente que responde a tu equipo con vuestros procedimientos y plantillas.</p></div>
+          <div class="sector"><h3>Restaurante</h3><p>Resumen semanal de ventas, coste de compras y reseñas nuevas que piden respuesta.</p></div>
+          <div class="sector"><h3>Empresa de servicios</h3><p>Lista de presupuestos enviados sin respuesta, con recordatorio para hacer seguimiento.</p></div>
         </div>
+        <p class="nota-ejemplos">Son ejemplos de proyectos posibles, no casos de clientes. ¿Otra tarea que se repite cada semana? La vemos juntos en el diagnóstico.</p>
       </div>
     </section>
 
-    <!-- Proyectos de IA -->
-    <section class="banda" id="proyectos-ia">
-      <div class="contenedor">
-        <h2>Software a medida para lo que hoy se hace a mano.</h2>
-        <p class="entradilla">Herramientas a medida con IA, con alcance y precio cerrados antes de empezar: para ventas, clientes, pedidos, compras, logística o servicio técnico.</p>
-        <div class="ia-rejilla">
-          <div class="ia-tipos">
-            <div class="capa"><h3>Configuradores y presupuestos</h3><p>Precio y margen de un pedido a medida en minutos, no en días.</p></div>
-            <div class="capa capa-ia"><h3>Portales de clientes</h3><p>Tus clientes consultan pedidos y facturas sin llamaros.</p></div>
-            <div class="capa"><h3>Automatizaciones</h3><p>Los pedidos que llegan por email, dados de alta solos en vuestro sistema.</p></div>
-            <div class="capa"><h3>Agentes de IA</h3><p>Previsión de stock, rutas de reparto o un asistente que responde con vuestros documentos.</p></div>
-          </div>
-          <div class="ia-destacado">
-            <p class="caso-sector">Nuestro propio sistema</p>
-            <h3>La revisión semanal de 8 cuentas pasa de 4 horas a 15 minutos.</h3>
-            <p>Lo construimos primero para nosotros: reúne los datos de todos los clientes, avisa cada día si algo falla y prepara cada lunes las decisiones de la semana.</p>
-            <a href="proyectos-ia.html" class="boton boton-principal">Ver software a medida</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Resultados -->
     <section class="banda casos" id="resultados">
       <div class="contenedor">
-        <h2>Resultados de clientes reales.</h2>
-        <p class="entradilla">Datos sacados directamente de las cuentas publicitarias. Mostramos el sector y no el nombre, por confidencialidad.</p>
-
-        <article class="caso">
-          <div class="caso-texto">
-            <p class="caso-sector">Fabricante de mobiliario infantil y juvenil</p>
-            <h3>Más de 5.000 contactos en diez meses, a 1,45 € de media.</h3>
-            <p>Combinamos campañas de captación por zona con formularios de cualificación en Meta, y medimos el coste de cada tipo de contacto para decidir dónde poner la inversión.</p>
-          </div>
-          <dl class="caso-cifras">
-            <div><dt>Contactos</dt><dd>5.127</dd></div>
-            <div><dt>Coste medio por contacto</dt><dd>1,45 €</dd></div>
-            <div><dt>Con formulario de cualificación</dt><dd>0,89 €</dd></div>
-          </dl>
-          <p class="caso-fuente">Fuente: Meta Ads, enero a octubre de 2026.</p>
-        </article>
-
-        <article class="caso">
-          <div class="caso-texto">
-            <p class="caso-sector">Tienda de descanso y sofás</p>
-            <h3>Más de 20.000 € en ventas en cinco semanas, con 1.275 € en anuncios.</h3>
-            <p>Reestructuramos la cuenta hacia captación con formulario y montamos el seguimiento de cada contacto, de la primera llamada a la venta, en una hoja compartida con el equipo comercial.</p>
-          </div>
-          <dl class="caso-cifras">
-            <div><dt>Contactos</dt><dd>585</dd></div>
-            <div><dt>Ventas cerradas</dt><dd>56</dd></div>
-            <div><dt>Facturación estimada</dt><dd>+20.000 €</dd></div>
-            <div><dt>Inversión en anuncios</dt><dd>1.275 €</dd></div>
-          </dl>
-          <p class="caso-fuente">Fuente: Meta Ads y registro de ventas del cliente, del 30 de octubre al 5 de diciembre de 2026. A las ventas sin importe anotado se les aplica el ticket medio de las que sí lo tienen (360 €).</p>
-        </article>
+        <h2>Resultados reales.</h2>
+        <p class="entradilla">Mostramos el sector y no el nombre, por confidencialidad.</p>
 
         <article class="caso">
           <div class="caso-texto">
             <p class="caso-sector">Tienda online de muebles</p>
-            <h3>Las ventas vuelven a medirse y las campañas nuevas devuelven 9,14 € por cada euro invertido.</h3>
-            <p>Los informes llevaban 14 días sin registrar ventas y la facturación caía sin explicación. Reparamos la medición, encontramos la causa (faltaban los pedidos de muebles grandes) y lanzamos dos campañas centradas en ellos.</p>
+            <h3>Las ventas vuelven a medirse y la caída de facturación ya tiene causa y plan.</h3>
+            <p>Los informes llevaban 14 días sin registrar ventas porque se enviaban a un servicio que ya no existía, y la facturación de diciembre caía un 59 % frente al año anterior. Reparamos el registro, cruzamos pedidos, visitas y anuncios, y encontramos la causa: faltaban los pedidos de muebles grandes. Las dos campañas que lanzamos para recuperarlos devuelven 9,14 € por cada euro invertido.</p>
           </div>
           <dl class="caso-cifras">
             <div><dt>Días sin registrar ventas, corregidos</dt><dd>14</dd></div>
             <div><dt>Pedido medio en la caída (antes 431 €)</dt><dd>164 €</dd></div>
             <div><dt>ROAS de las campañas nuevas</dt><dd>9,14</dd></div>
           </dl>
-          <p class="caso-fuente">Fuente: Google Ads, Analytics y tienda online del cliente, diciembre de 2026.</p>
+        </article>
+
+        <article class="caso">
+          <div class="caso-texto">
+            <p class="caso-sector">Nuestro propio sistema</p>
+            <h3>Nuestra revisión semanal de 8 cuentas pasa de 4 horas a 15 minutos.</h3>
+            <p>Lo construimos primero para nosotros: reúne los datos de todos los clientes, avisa cada día si algo falla y prepara cada lunes las decisiones de la semana. Es el mismo método que aplicamos en tu empresa.</p>
+          </div>
+          <dl class="caso-cifras">
+            <div><dt>Tiempo de la revisión semanal</dt><dd>−94 %</dd></div>
+            <div><dt>Cuentas vigiladas cada día</dt><dd>8</dd></div>
+            <div><dt>Coste de IA en los avisos diarios</dt><dd>0 €</dd></div>
+          </dl>
         </article>
       </div>
     </section>
 
-    <!-- Diagnóstico -->
-    <section class="banda" id="diagnostico">
-      <div class="contenedor diagnostico-rejilla">
-        <div>
-          <h2>Antes de proponerte nada, analizamos tu negocio.</h2>
-          <p class="entradilla">Llegamos a la primera sesión con tu negocio revisado desde fuera, como lo vería un cliente. Hablamos de datos concretos, no de generalidades.</p>
-          <div class="hero-acciones">
-            <button type="button" id="ctaMidWa" class="boton boton-wa">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
-              Escríbenos por WhatsApp
-            </button>
-          </div>
-        </div>
-        <ul class="preguntas">
-          <li><strong>¿Tus anuncios miden clientes o solo clics?</strong><span>Comprobamos si las campañas saben qué visitas acaban en contacto o venta.</span></li>
-          <li><strong>¿Tu web funciona bien en el móvil?</strong><span>Velocidad, claridad de la primera pantalla y si el botón de contacto está a mano.</span></li>
-          <li><strong>¿Cuánto tardas en responder un WhatsApp?</strong><span>Un contacto que espera horas suele acabar en la competencia.</span></li>
-          <li><strong>¿Cómo te ve Google?</strong><span>Tu ficha, tus reseñas y si respondes a ellas.</span></li>
-          <li><strong>¿Cuánto te cuesta hoy cada cliente?</strong><span>Si no lo sabes, ese es el primer punto que resolvemos.</span></li>
+    <section class="banda servicios" id="compromisos">
+      <div class="contenedor">
+        <h2>Cinco compromisos en cada proyecto.</h2>
+        <ul class="compromisos">
+          <li><strong>El proyecto es tuyo</strong><span>El código y los datos de tu proyecto son tuyos, documentados y en tus cuentas. Gogoa conserva solo sus piezas reutilizables.</span></li>
+          <li><strong>Tú decides</strong><span>El sistema hace lo repetitivo y propone. Lo dudoso y lo importante lo aprueba alguien de tu equipo.</span></li>
+          <li><strong>Sin licencias por usuario</strong><span>Pagas el proyecto, no una cuota por persona. El uso de la IA va a tu nombre, en tu propia cuenta.</span></li>
+          <li><strong>Si no hace falta IA, te lo decimos</strong><span>A veces basta una automatización sencilla, o no compensa hacer nada.</span></li>
+          <li><strong>Medimos el ahorro</strong><span>Cada proyecto arranca con una cifra que mejorar: horas, errores o ventas.</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- Quién -->
+    <section class="banda" id="proceso">
+      <div class="contenedor">
+        <h2>Empieza por algo pequeño.</h2>
+        <p class="entradilla">Precio cerrado antes de empezar y sin tarifas por horas. Lo habitual es resolver primero una tarea concreta y crecer desde ahí.</p>
+        <div class="tamanos">
+          <div class="tamano primero"><span class="sello">La forma habitual de empezar</span><h3>Primer proyecto</h3><p>Una tarea concreta, resuelta en 2 o 3 semanas. Si te convence, crecemos desde ahí.</p><span class="ejemplo">Ejemplo: el informe de ventas de cada lunes</span></div>
+          <div class="tamano"><h3>Sistema completo</h3><p>Varias fuentes de datos, avisos diarios y resumen semanal. De 4 a 6 semanas.</p><span class="ejemplo">Ejemplo: nuestro propio sistema</span></div>
+          <div class="tamano"><h3>Proyecto avanzado</h3><p>Conexión con tu ERP o CRM y varias tareas a la vez. De 2 a 3 meses.</p><span class="ejemplo">Ejemplo: ventas y almacén en un solo sistema</span></div>
+        </div>
+        <ol class="pasos" style="max-width:760px">
+          <li><strong>Sesión de 30 minutos</strong><span>Nos cuentas qué tarea se hace a mano y vemos si merece la pena automatizarla. Te respondemos en menos de 24 horas.</span></li>
+          <li><strong>Diagnóstico</strong><span>En 5 a 10 días hábiles: mapa del proceso, lo que cuesta hoy en horas y tres propuestas con precio cerrado, plazo y ahorro esperado. Tiene precio cerrado y se descuenta del proyecto.</span></li>
+          <li><strong>Alcance en una página</strong><span>Qué se entrega, cuándo, cuánto cuesta, cómo se da por bueno y qué queda fuera. Firmado antes de empezar.</span></li>
+          <li><strong>Primer proceso en marcha</strong><span>Un solo proceso, probado con tus datos reales. Ves avances cada dos semanas.</span></li>
+          <li><strong>Ajuste y mantenimiento</strong><span>Enseñamos a tu equipo a usarlo y lo ajustamos durante 30 días. Después lo mantenemos si quieres, sin permanencia.</span></li>
+        </ol>
+        <p class="letra-pequena">El coste de uso de la IA va a tu nombre, en tu propia cuenta.</p>
+      </div>
+    </section>
+
+    <section class="banda quien" id="para-quien">
+      <div class="contenedor">
+        <h2>Para quién es, y para quién no.</h2>
+        <div class="sectores" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+          <div class="sector"><h3>Encaja si…</h3><p>Tu empresa ya funciona y tiene una tarea repetitiva concreta que consume horas cada semana: presupuestos, pedidos, facturas, informes o consultas de clientes.</p></div>
+          <div class="sector"><h3>No encaja si…</h3><p>Buscas una plataforma ya hecha con cuota mensual, no hay un proceso concreto por el que empezar o quieres que la IA decida sola lo que necesita criterio humano.</p></div>
+        </div>
+      </div>
+    </section>
+
     <section class="quien banda" id="quien">
       <div class="contenedor quien-rejilla">
         <div>
-          <h2>Quién lidera tu proyecto.</h2>
-          <blockquote>Cada cuenta la dirige un estratega senior de principio a fin: sin intermediarios y sin proyectos que cambian de manos.</blockquote>
-          <p class="quien-firma"><strong>Borja</strong>, fundador y director de estrategia</p>
+          <h2>Una persona senior, del diagnóstico al mantenimiento.</h2>
+          <blockquote>Quien entiende tu negocio es quien construye el sistema: sin intermediarios y sin equipos que cambian a mitad de proyecto.</blockquote>
+          <p class="quien-firma"><strong>Borja</strong>, fundador de Gogoa</p>
           <div class="trayectoria">
             <p>Borja trabaja en marketing y datos desde 2014. Antes de fundar Gogoa participó en proyectos para:</p>
             <ul class="marcas" aria-label="Marcas de la trayectoria previa">
               <li>Mercadona</li><li>Toyota</li><li>Leroy Merlin</li><li>Philip Morris</li><li>MásMóvil</li><li>Helvetia Seguros</li>
             </ul>
-            <p style="margin-top:14px;">Esa trayectoria es anterior a Gogoa; estas marcas no son clientes de la agencia. Hoy dirige la estrategia de cada cuenta y coordina a la especialista en diseño y producción creativa y a los agentes de IA que analizan los datos de cada cliente.</p>
+            <p style="margin-top:14px;">Esa trayectoria es anterior a Gogoa; estas marcas no son clientes de la agencia.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Preguntas -->
     <section class="banda faq" id="preguntas">
       <div class="contenedor faq-rejilla">
         <h2>Preguntas frecuentes.</h2>
         <div class="faq-lista">
           <details>
-            <summary>¿Cuánto cuesta trabajar con Gogoa?</summary>
-            <p>Cada propuesta se define después de la sesión de estrategia, según los canales, el volumen de campañas y si incluye medición, creatividades o el asistente de WhatsApp. Recibes un precio mensual cerrado y por escrito, sin costes ocultos.</p>
+            <summary>¿Cuánto cuesta un proyecto?</summary>
+            <p>Depende de la tarea, de cuántas fuentes de datos haya que conectar y de si hay que integrarlo con tu ERP o CRM. Después del diagnóstico recibes tres propuestas, cada una con precio cerrado, plazo y ahorro esperado. El diagnóstico también tiene precio cerrado y se descuenta del proyecto.</p>
           </details>
           <details>
-            <summary>¿Hay permanencia?</summary>
-            <p>No. Trabajamos mes a mes. Si dejamos de aportarte valor, puedes parar cuando quieras y las cuentas publicitarias siguen siendo tuyas.</p>
+            <summary>¿De quién es el código?</summary>
+            <p>El código y los datos de tu proyecto son tuyos, documentados para que otra persona pueda mantenerlos. Gogoa conserva los componentes propios que reutiliza entre proyectos. No hay licencias por usuario.</p>
           </details>
           <details>
-            <summary>¿Cuánto tengo que invertir en anuncios?</summary>
-            <p>Depende del sector, la zona y el ticket de lo que vendes. En la primera sesión te decimos con qué presupuesto tiene sentido empezar y qué resultados son razonables con él, antes de que inviertas nada.</p>
+            <summary>¿Y si no necesito IA?</summary>
+            <p>Te lo decimos en la primera sesión. Muchas tareas se resuelven con una automatización sencilla, y otras no compensa tocarlas.</p>
           </details>
           <details>
-            <summary>¿Cuándo empiezo a ver resultados?</summary>
-            <p>Las primeras señales suelen llegar en las primeras semanas. La optimización de verdad llega cuando hay datos suficientes para decidir, normalmente a partir del segundo mes.</p>
+            <summary>¿Necesito un equipo técnico?</summary>
+            <p>No. Nos encargamos de todo, desde conectar los datos hasta enseñar a tu equipo a usarlo. Solo necesitamos a alguien que conozca el proceso y nos dé acceso a las herramientas.</p>
           </details>
           <details>
-            <summary>¿Qué hace exactamente la IA?</summary>
-            <p>Nuestros agentes revisan cada día las cuentas publicitarias, la web, la medición y las conversaciones, y detectan caídas, gastos sin retorno y oportunidades. No toman decisiones solos: cada cambio lo valida y lo ejecuta un estratega.</p>
+            <summary>¿Qué pasa con mis datos?</summary>
+            <p>El sistema se monta en tus cuentas y a tu nombre. Por defecto solo lee tus datos y no cambia nada sin un permiso expreso. Si dejamos de trabajar juntos, todo sigue siendo tuyo.</p>
           </details>
           <details>
-            <summary>¿Hacéis software que no sea de marketing?</summary>
-            <p>Sí. Construimos herramientas internas, portales, automatizaciones y agentes de IA para ventas, pedidos, stock, logística o atención al cliente, con precio cerrado antes de empezar. <a href="proyectos-ia.html">Ver software a medida</a>.</p>
+            <summary>¿Con qué herramientas trabajáis?</summary>
+            <p>Con las habituales en una empresa: hojas de cálculo de Google o Excel, tiendas online como Shopify o WooCommerce, CRM, ERP, email y WhatsApp Business. Si usas otra, la vemos en el diagnóstico.</p>
           </details>
           <details>
-            <summary>¿Trabajáis con mi plataforma?</summary>
-            <p>Sí, con las habituales: Shopify, WooCommerce, PrestaShop y webs a medida, además de Meta Ads, Google Ads, GA4 y WhatsApp Business.</p>
+            <summary>¿Y si solo necesito marketing?</summary>
+            <p>También lo hacemos: captación con anuncios, web y WhatsApp, y medición para tiendas online. <a href="captacion.html">Ver captación de clientes</a>.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- Contacto -->
     <section class="banda" id="contacto">
       <div class="contenedor contacto-rejilla">
         <div>
-          <h2>Cómo empezamos.</h2>
-          <ol class="pasos">
-            <li><strong>Revisamos tu solicitud</strong><span>Te respondemos en menos de 24 h para confirmar si encajamos y fijar la sesión.</span></li>
-            <li><strong>Sesión de estrategia de 30 minutos</strong><span>Con el análisis previo de tu negocio: dónde se pierde dinero hoy y qué haríamos primero.</span></li>
-            <li><strong>Propuesta cerrada</strong><span>Objetivos, alcance y precio mensual por escrito. Tú decides si avanzar.</span></li>
-          </ol>
-          <p class="promesa">Cada cuenta la dirige personalmente el fundador, así que trabajamos con un número limitado de clientes. Si no somos la agencia adecuada para tu momento, te lo diremos en esa primera conversación.</p>
+          <h2>Hablemos de tu proyecto.</h2>
+          <p class="entradilla">Cuéntanos qué tarea te quita más tiempo cada semana. Te respondemos en menos de 24 horas.</p>
+          <p class="promesa">Cada proyecto lo diseña y lo construye personalmente el fundador, así que trabajamos con un número limitado de proyectos a la vez. Si no somos la opción adecuada, te lo diremos en la primera conversación.</p>
         </div>
 
         <div class="formulario">
-          <h3>Solicita una sesión de estrategia</h3>
-          <p>Cuéntanos tu negocio y tus objetivos. Te respondemos en menos de 24 h.</p>
+          <h3>Cuéntanos tu proyecto</h3>
+          <p>Con estos datos preparamos la primera conversación.</p>
           <form id="leadForm" novalidate>
-            <input type="hidden" name="_subject" value="Nuevo lead desde gogoa.es">
+            <input type="hidden" name="_subject" value="Nuevo proyecto de IA desde gogoa.es">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="interes" value="Un proyecto de datos o IA a medida">
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
             <div class="campos">
               <div class="campo">
@@ -703,30 +621,20 @@
               </div>
               <div class="campo">
                 <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-                <input id="email" name="email" type="email" required autocomplete="email" placeholder="maria@minegocio.es">
-              </div>
-              <div class="campo campo-ancho">
-                <label for="interes">¿Qué te interesa?</label>
-                <select id="interes" name="interes">
-                  <option>Captar más clientes (anuncios, web y WhatsApp)</option>
-                  <option>Medir mejor mi negocio (analítica y rentabilidad)</option>
-                  <option>Un proyecto de datos o IA a medida</option>
-                  <option>Aún no lo sé</option>
-                </select>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="maria@miempresa.es">
               </div>
               <div class="campo">
-                <label for="facturacion">Facturación mensual</label>
-                <select id="facturacion" name="facturacion">
-                  <option value="">Prefiero no decirlo</option>
-                  <option>Menos de 10.000 €</option>
-                  <option>10.000 € – 30.000 €</option>
-                  <option>30.000 € – 100.000 €</option>
-                  <option>Más de 100.000 €</option>
+                <label for="presupuesto">Presupuesto aproximado</label>
+                <select id="presupuesto" name="presupuesto">
+                  <option value="">Aún no lo sé</option>
+                  <option>Menos de 3.000 €</option>
+                  <option>3.000 € – 8.000 €</option>
+                  <option>Más de 8.000 €</option>
                 </select>
               </div>
               <div class="campo campo-ancho">
-                <label for="mensaje">¿Qué te gustaría resolver? <span class="req" aria-hidden="true">*</span></label>
-                <textarea id="mensaje" name="mensaje" required placeholder="Qué vendes, a quién y qué te gustaría conseguir"></textarea>
+                <label for="mensaje">¿Qué tarea te gustaría resolver? <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="mensaje" name="mensaje" required placeholder="Qué hace tu empresa, qué tarea se repite cada semana y qué herramientas usáis"></textarea>
               </div>
               <label class="legal campo-ancho">
                 <input type="checkbox" name="privacidad" value="Leída y aceptada" required>
@@ -736,8 +644,8 @@
                 <input type="checkbox" name="comunicaciones" value="Sí, acepta comunicaciones comerciales (email y WhatsApp)">
                 <span>Quiero recibir novedades y propuestas de Gogoa por email y WhatsApp. Puedes darte de baja cuando quieras.</span>
               </label>
-              <button type="submit" class="boton boton-principal campo-ancho" id="submitBtn">Solicitar sesión</button>
-              <div class="form-success campo-ancho" id="formSuccess" role="status">Solicitud recibida. Te escribimos en menos de 24 h para fijar la sesión.</div>
+              <button type="submit" class="boton boton-principal campo-ancho" id="submitBtn">Enviar</button>
+              <div class="form-success campo-ancho" id="formSuccess" role="status">Recibido. Te escribimos en menos de 24 h.</div>
               <div class="form-error campo-ancho" id="formError" role="alert">No se ha podido enviar. Prueba de nuevo o escríbenos por WhatsApp.</div>
               <p class="info-rgpd campo-ancho">Responsable: Biurrun Inversiones, S.L. (Gogoa). Usamos tus datos para responder a tu solicitud y, si lo marcas, para enviarte comunicaciones. No los cedemos a terceros salvo a los proveedores que nos prestan servicio. Puedes ejercer tus derechos escribiendo a clientes@gogoa.es. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
             </div>
@@ -751,11 +659,11 @@
     <div class="contenedor">
       <div class="pie-rejilla">
         <div>
-          <a href="#" class="marca">gogoa</a>
+          <a href="/" class="marca">gogoa</a>
           <p>Software a medida con IA y marketing de captación.</p>
         </div>
         <ul>
-          <li><a href="proyectos-ia.html">Software a medida</a></li>
+          <li><a href="captacion.html">Captación de clientes</a></li>
           <li><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a></li>
           <li><a href="https://wa.me/34618792084" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="https://instagram.com/gogoa.es" target="_blank" rel="noopener">Instagram</a></li>
@@ -771,254 +679,38 @@
     </div>
   </footer>
 
-  <!-- WhatsApp: widget flotante (dos pasos) -->
-  <div id="waWidget">
-    <div id="waPanel">
-      <div class="wa-panel-cab">
-        <strong>¿Hablamos?</strong>
-        <button id="waClose" aria-label="Cerrar">✕</button>
-      </div>
-      <p>Cuéntanos qué necesita tu negocio y te respondemos hoy.</p>
-      <button type="button" id="navWaCta">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
-        <span class="wa-cta-txt">Abrir WhatsApp</span>
-      </button>
-    </div>
-    <button id="waFab" aria-label="Hablar por WhatsApp">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
-    </button>
-  </div>
-
-  <!-- WhatsApp: modal de confirmación -->
-  <div id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitulo">
-    <div class="wa-modal-caja">
-      <h3 id="waModalTitulo">Antes de abrir WhatsApp</h3>
-      <p>Este chat es para hablar de <strong>software a medida, captar más clientes o medir mejor tu negocio</strong>. Si es lo que buscas, adelante.</p>
-      <a href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20hablar%20de%20un%20proyecto%20de%20software%20a%20medida%20para%20mi%20empresa" target="_blank" rel="noopener" id="waConfirm">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
-        Sí, abrir WhatsApp
-      </a>
-      <button type="button" id="waCancel">Ahora no</button>
-    </div>
-  </div>
+  <a id="waFab" href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20hablar%20de%20un%20proyecto%20de%20software%20a%20medida%20para%20mi%20empresa" target="_blank" rel="noopener" aria-label="Hablar por WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:9999;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg></a>
 
   <script>
-    /* Ecosistema de agentes: animación ilustrativa */
-    (function(){
-      const svg = document.querySelector('.eco-svg');
-      const logEl = document.getElementById('ecoLog');
-      if (!logEl) return;
-      const NS = 'http://www.w3.org/2000/svg';
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const fuentes = ['Meta Ads', 'Google Ads', 'GA4', 'Tienda y CRM', 'WhatsApp'];
-      const agentes = ['Medición', 'Campañas', 'Creatividades', 'Conversaciones', 'Informes'];
-      const ys = [50, 130, 210, 290, 370];
-      const C = { x: 480, y: 210 };
-      const rutasG = document.getElementById('ecoRutas'), paqG = document.getElementById('ecoPaquetes'), nodG = document.getElementById('ecoNodos');
-      const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); (p || nodG).appendChild(e); return e; };
-      const rIn = [], rOut = [], nodosAg = [];
-      ys.forEach((y, i) => {
-        rIn.push(el('path', { d: `M178 ${y} C 320 ${y}, 330 ${C.y}, ${C.x - 92} ${C.y}` }, rutasG));
-        rOut.push(el('path', { d: `M${C.x + 92} ${C.y} C 630 ${C.y}, 640 ${y}, 782 ${y}` }, rutasG));
-        const gf = el('g', {}); el('rect', { x: 18, y: y - 21, width: 160, height: 42, rx: 21, fill: 'rgba(251,250,252,.06)', stroke: 'rgba(217,201,230,.28)' }, gf);
-        el('text', { x: 98, y: y + 5, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 500 }, gf).textContent = fuentes[i];
-        const ga = el('g', {}); const r = el('rect', { x: 782, y: y - 21, width: 160, height: 42, rx: 12, fill: 'rgba(251,250,252,.06)', stroke: 'rgba(217,70,239,.45)' }, ga);
-        el('text', { x: 862, y: y - 2, 'text-anchor': 'middle', 'font-size': 10, fill: '#D9C9E6', style: 'fill:#D9C9E6' }, ga).textContent = 'Agente';
-        el('text', { x: 862, y: y + 13, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 600 }, ga).textContent = agentes[i];
-        nodosAg.push(r);
-      });
-      el('circle', { cx: C.x, cy: C.y, r: 120, fill: 'url(#ecoBrillo)' });
-      const centro = el('rect', { x: C.x - 92, y: C.y - 38, width: 184, height: 76, rx: 18, fill: '#D946EF' });
-      el('text', { x: C.x, y: C.y - 4, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 800, style: 'fill:#24132E' }).textContent = 'Orquestador';
-      el('text', { x: C.x, y: C.y + 17, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 500, style: 'fill:#24132E' }).textContent = 'reparte y prioriza';
-
-      const mensajes = [
-        [0, 'GA4 y la tienda no cuadran en 3 pedidos de ayer. Revisando duplicados.'],
-        [1, 'Término de búsqueda con gasto y sin ventas. Propuesta: negativizar.'],
-        [2, 'La versión B supera a la A en clics tras 2.000 impresiones.'],
-        [3, '4 contactos de WhatsApp sin respuesta en 2 h. Aviso enviado.'],
-        [1, 'Frecuencia alta en retargeting. Propuesta: rotar anuncios.'],
-        [0, 'Evento de compra sin valor en 2 pedidos. Revisar etiqueta.'],
-        [4, 'Informe semanal preparado: inversión, contactos y coste por cliente.'],
-        [3, 'Contacto con presupuesto confirmado. Pasa a llamada.'],
-        [1, 'Campaña limitada por presupuesto con buen coste. Propuesta: reasignar.'],
-        [2, 'Señales de cansancio en el vídeo principal. Pedir nueva versión.'],
-        [0, 'Banner de cookies y modo de consentimiento funcionando correctamente.'],
-        [4, 'Resumen del mes listo para revisión.']
-      ];
-      let minuto = 9 * 60 + 2, mi = 0, pendientesHumano = 0;
-      function hora() { minuto += 1 + Math.floor(Math.random() * 4); const h = Math.floor(minuto / 60) % 24, m = minuto % 60; return String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0'); }
-      function linea(agente, texto, humano) {
-        const li = document.createElement('li');
-        li.innerHTML = `<span>${hora()}</span><b class="eco-agente${humano ? ' eco-humano' : ''}">${humano ? 'Estrategia' : 'Agente ' + agente.toLowerCase()}</b><span></span>`;
-        li.lastChild.textContent = texto;
-        logEl.prepend(li);
-        while (logEl.children.length > 8) logEl.lastChild.remove();
-      }
-      function siguienteMensaje() {
-        const [a, t] = mensajes[mi % mensajes.length]; mi++;
-        linea(agentes[a], t, false);
-        pendientesHumano++;
-        if (pendientesHumano >= 3) { pendientesHumano = 0; setTimeout(() => linea('', 'Borja revisa las propuestas y aprueba los cambios.', true), 900); }
-        return a;
-      }
-      /* Panel lateral: contadores, anillo y pipeline */
-      const fmt = n => n.toLocaleString('es-ES');
-      let senales = 1204, alertas = 3, pend = 2, avance = 71, paso = 2;
-      const pipe = [...document.querySelectorAll('#ecoPipeline li')];
-      function pintaPipeline() { pipe.forEach((li, i) => { li.classList.toggle('hecho', i < paso); li.classList.toggle('activo', i === paso); }); }
-      function tickPanel() {
-        senales += 3 + Math.floor(Math.random() * 9);
-        if (Math.random() < .35) alertas = Math.max(1, alertas + (Math.random() < .5 ? -1 : 1));
-        if (Math.random() < .3) pend = Math.max(0, Math.min(5, pend + (Math.random() < .5 ? -1 : 1)));
-        avance = avance >= 99 ? 12 : avance + 1;
-        paso = (paso + 1) % (pipe.length + 1);
-        document.getElementById('kpiSenales').textContent = fmt(senales);
-        document.getElementById('kpiAlertas').textContent = alertas;
-        document.getElementById('kpiPend').textContent = pend;
-        document.getElementById('anilloTxt').textContent = avance + ' %';
-        document.getElementById('anillo').setAttribute('stroke-dashoffset', String(314 - 314 * avance / 100));
-        pintaPipeline();
-      }
-      pintaPipeline();
-
-      if (reduce || !svg) { for (let i = 0; i < 5; i++) siguienteMensaje(); return; }
-
-      /* Partículas de fondo */
-      const cv = document.querySelector('.eco-particulas'), ctx = cv.getContext('2d');
-      let W = 0, H = 0, puntos = [];
-      function medir() {
-        const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
-        W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
-        puntos = Array.from({ length: Math.round(W / 14) }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: Math.random() * 1.4 + .4 }));
-      }
-      let animando = false;
-      function dibuja() {
-        if (!animando) return;
-        ctx.clearRect(0, 0, W, H);
-        for (const p of puntos) {
-          p.x += p.vx; p.y += p.vy;
-          if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1;
-          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fillStyle = 'rgba(240,171,252,.45)'; ctx.fill();
-        }
-        for (let i = 0; i < puntos.length; i++) for (let j = i + 1; j < puntos.length; j++) {
-          const a = puntos[i], b = puntos[j], dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
-          if (d2 < 4200) { ctx.strokeStyle = `rgba(217,70,239,${.16 * (1 - d2 / 4200)})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
-        }
-        requestAnimationFrame(dibuja);
-      }
-      medir(); window.addEventListener('resize', medir);
-
-      function paquete(path, dur, color, alFinal) {
-        const c = el('circle', { r: 4, fill: color }, paqG);
-        const L = path.getTotalLength(); const t0 = performance.now();
-        (function paso(t) {
-          const k = Math.min(1, (t - t0) / dur), pt = path.getPointAtLength(L * k);
-          c.setAttribute('cx', pt.x); c.setAttribute('cy', pt.y);
-          if (k < 1) requestAnimationFrame(paso); else { c.remove(); alFinal && alFinal(); }
-        })(t0);
-      }
-      function pulso(r) { r.setAttribute('fill', 'rgba(217,70,239,.32)'); setTimeout(() => r.setAttribute('fill', 'rgba(251,250,252,.06)'), 700); }
-      function ciclo() {
-        if (document.hidden) return;
-        const [a] = mensajes[mi % mensajes.length];
-        const f = Math.floor(Math.random() * 5);
-        paquete(rIn[f], 1100, '#F0ABFC', () => {
-          centro.setAttribute('fill', '#E879F9'); setTimeout(() => centro.setAttribute('fill', '#D946EF'), 250);
-          paquete(rOut[a], 1000, '#D946EF', () => { pulso(nodosAg[a]); siguienteMensaje(); });
-        });
-        // tráfico de fondo
-        paquete(rIn[(f + 2) % 5], 1400, 'rgba(217,201,230,.55)');
-      }
-      let activo = null;
-      const io = new IntersectionObserver(es => es.forEach(e => {
-        if (e.isIntersecting && !activo) { ciclo(); activo = setInterval(() => { ciclo(); tickPanel(); }, 2400); animando = true; requestAnimationFrame(dibuja); }
-        else if (!e.isIntersecting && activo) { clearInterval(activo); activo = null; animando = false; }
-      }), { threshold: 0.2 });
-      siguienteMensaje(); siguienteMensaje();
-      io.observe(svg.closest('.eco'));
-    })();
-  </script>
-
-  <script>
-    /* Cabecera: borde al hacer scroll */
     (function(){
       const cab = document.getElementById('cabecera');
       const f = () => cab.classList.toggle('con-borde', window.scrollY > 8);
       f(); window.addEventListener('scroll', f, { passive: true });
     })();
 
-    /* WhatsApp: widget + modal (misma lógica y eventos que la versión anterior) */
-    (function(){
-      const fab = document.getElementById('waFab');
-      const panel = document.getElementById('waPanel');
-      const close = document.getElementById('waClose');
-      const cta = document.getElementById('navWaCta');
-      const modal = document.getElementById('waModal');
-      let armTimer = null;
-      function disarm() {
-        clearTimeout(armTimer);
-        cta.style.pointerEvents = 'none';
-        cta.style.opacity = '0.55';
-        cta.querySelector('.wa-cta-txt').textContent = 'Un momento…';
-      }
-      function arm() {
-        cta.style.pointerEvents = 'auto';
-        cta.style.opacity = '1';
-        cta.querySelector('.wa-cta-txt').textContent = 'Abrir WhatsApp';
-      }
-      function abrirModal(etiqueta) {
-        modal.style.display = 'flex';
-        document.getElementById('waConfirm').focus();
-        if (typeof gtag !== 'undefined') gtag('event', 'wa_modal_open', etiqueta ? { event_category: 'engagement', event_label: etiqueta } : { event_category: 'engagement' });
-      }
-      fab.addEventListener('click', () => {
-        const open = panel.style.display === 'block';
-        if (open) { panel.style.display = 'none'; return; }
-        panel.style.display = 'block';
-        disarm();
-        armTimer = setTimeout(arm, 1500);
-        if (typeof gtag !== 'undefined') gtag('event', 'wa_widget_open', { event_category: 'engagement' });
-      });
-      close.addEventListener('click', () => { panel.style.display = 'none'; });
-      cta.addEventListener('click', () => { panel.style.display = 'none'; abrirModal(); });
-      document.getElementById('ctaEarlyWa').addEventListener('click', () => abrirModal('cta-temprano'));
-      document.getElementById('ctaMidWa').addEventListener('click', () => abrirModal('cta-embudo'));
-      document.getElementById('waCancel').addEventListener('click', () => { modal.style.display = 'none'; });
-      modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.style.display = 'none'; });
-      document.getElementById('waConfirm').addEventListener('click', () => { setTimeout(() => { modal.style.display = 'none'; }, 300); });
-    })();
-
-    /* Formulario → FormSubmit (sin cambios de endpoint ni de conversiones) */
+    /* Formulario → FormSubmit (mismo destino que la portada) */
     async function handleFormSubmit(form) {
       const successEl = form.querySelector('.form-success');
       const errorEl   = form.querySelector('.form-error');
       const submitBtn = form.querySelector('button[type="submit"]');
       successEl.style.display = 'none';
       errorEl.style.display = 'none';
-
       const nombre = form.querySelector('[name="nombre"]').value.trim();
       const email = form.querySelector('[name="email"]').value.trim();
       const telefono = form.querySelector('[name="telefono"]').value.trim();
       const mensaje = form.querySelector('[name="mensaje"]').value.trim();
       const privacidad = form.querySelector('[name="privacidad"]').checked;
-
       if (!nombre || !email || !telefono || !mensaje) {
-        errorEl.textContent = 'Faltan campos obligatorios: nombre, teléfono, email y qué te gustaría resolver.';
-        errorEl.style.display = 'block';
-        return;
+        errorEl.textContent = 'Faltan campos obligatorios: nombre, teléfono, email y qué tarea te gustaría resolver.';
+        errorEl.style.display = 'block'; return;
       }
       if (!privacidad) {
         errorEl.textContent = 'Para enviarlo, marca que has leído la política de privacidad.';
-        errorEl.style.display = 'block';
-        return;
+        errorEl.style.display = 'block'; return;
       }
-
       submitBtn.disabled = true;
       const oldText = submitBtn.textContent;
       submitBtn.textContent = 'Enviando…';
-
       try {
         const formObj = {};
         new FormData(form).forEach((value, key) => { formObj[key] = value; });
@@ -1031,13 +723,11 @@
         if (data.success === 'true' || data.success === true) {
           if (typeof fbq !== 'undefined') fbq('track', 'Lead');
           conversionAds('formulario');
-          if (typeof gtag !== 'undefined') gtag('event', 'generate_lead', { currency: 'EUR', value: 500, event_label: 'home-formulario' });
+          if (typeof gtag !== 'undefined') gtag('event', 'generate_lead', { currency: 'EUR', value: 500, event_label: 'ia-formulario' });
           successEl.style.display = 'block';
           form.reset();
           successEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        } else {
-          throw new Error(data.message || 'Error');
-        }
+        } else { throw new Error(data.message || 'Error'); }
       } catch (err) {
         console.error(err);
         const waText = encodeURIComponent(`Hola Gogoa,\n\nNombre: ${nombre}\nEmail: ${email}\nTeléfono: ${telefono}\n\n${mensaje}`);
@@ -1055,27 +745,12 @@
     }
     document.getElementById('leadForm').addEventListener('submit', (e) => { e.preventDefault(); handleFormSubmit(e.target); });
 
-    /* Clic en los caminos de entrada */
-    document.querySelectorAll('[data-camino]').forEach(a => a.addEventListener('click', () => {
-      if (typeof gtag !== 'undefined') gtag('event', 'camino_click', { camino: a.dataset.camino });
-    }));
-
     /* Conversión: clic en cualquier enlace de WhatsApp */
     document.querySelectorAll('a[href*="wa.me"]').forEach(a => {
       a.addEventListener('click', () => {
         if (typeof fbq !== 'undefined') fbq('track', 'Contact');
         conversionAds('whatsapp');
-        if (typeof gtag !== 'undefined') {
-          gtag('event', 'whatsapp_click', { event_category: 'engagement', event_label: 'home' });
-          try {
-            if (Date.now() - window.__pageLoadT > 8000 && !sessionStorage.getItem('gl_home')) {
-              gtag('event', 'generate_lead', { currency: 'EUR', value: 500, event_label: 'home-whatsapp' });
-              sessionStorage.setItem('gl_home', '1');
-            }
-          } catch (e) {
-            gtag('event', 'generate_lead', { currency: 'EUR', value: 500, event_label: 'home-whatsapp' });
-          }
-        }
+        if (typeof gtag !== 'undefined') gtag('event', 'whatsapp_click', { event_category: 'engagement', event_label: 'ia' });
       });
     });
   </script>
@@ -1089,7 +764,6 @@
   </script>
 
   <!-- Meta Pixel -->
-  <script>window.__pageLoadT = Date.now();</script>
   <script>
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -1103,7 +777,5 @@
   fbq('init', '1563652121852282');
   fbq('track', 'PageView');
   </script>
-
-  <!-- Microsoft Clarity: lo carga consent.js solo si se acepta la analítica -->
 </body>
 </html>
