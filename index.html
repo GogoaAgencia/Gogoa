@@ -1030,6 +1030,7 @@
         const data = await response.json();
         if (data.success === 'true' || data.success === true) {
           if (typeof fbq !== 'undefined') fbq('track', 'Lead');
+          conversionAds('formulario');
           if (typeof gtag !== 'undefined') gtag('event', 'generate_lead', { currency: 'EUR', value: 500, event_label: 'home-formulario' });
           successEl.style.display = 'block';
           form.reset();
@@ -1046,6 +1047,12 @@
       submitBtn.disabled = false;
       submitBtn.textContent = oldText;
     }
+    /* Conversión de Google Ads (LocalROI): Gogoa - Lead web (formulario o WhatsApp). Una por sesión. */
+    function conversionAds(origen) {
+      if (typeof gtag === 'undefined') return;
+      try { if (sessionStorage.getItem('gogoa_conv_ads')) return; sessionStorage.setItem('gogoa_conv_ads', origen); } catch (e) {}
+      gtag('event', 'conversion', { send_to: 'AW-11341761661/jASkCNa0480dEP2YlqAq', value: 1.0, currency: 'EUR' });
+    }
     document.getElementById('leadForm').addEventListener('submit', (e) => { e.preventDefault(); handleFormSubmit(e.target); });
 
     /* Clic en los caminos de entrada */
@@ -1057,6 +1064,7 @@
     document.querySelectorAll('a[href*="wa.me"]').forEach(a => {
       a.addEventListener('click', () => {
         if (typeof fbq !== 'undefined') fbq('track', 'Contact');
+        conversionAds('whatsapp');
         if (typeof gtag !== 'undefined') {
           gtag('event', 'whatsapp_click', { event_category: 'engagement', event_label: 'home' });
           try {
