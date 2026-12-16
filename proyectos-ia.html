@@ -272,8 +272,7 @@
     /* ── Quién ── */
     .quien { background: var(--niebla); }
     .quien-rejilla { display: grid; gap: 40px; align-items: center; }
-    @media (min-width: 860px) { .quien-rejilla { grid-template-columns: 320px 1fr; gap: 72px; } }
-    .quien img { width: 100%; max-width: 320px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-l); filter: grayscale(1) contrast(1.05); }
+    .quien-rejilla > div { max-width: 760px; }
     .quien h2 { margin-bottom: 20px; }
     .quien blockquote { font-size: var(--t-3); line-height: 1.35; letter-spacing: -0.015em; font-weight: 500; max-width: 34ch; }
     .quien-firma { margin-top: 18px; color: var(--pizarra); }
@@ -532,7 +531,6 @@
 
     <section class="quien banda" id="quien">
       <div class="contenedor quien-rejilla">
-        <img src="borja.jpg" alt="Borja, fundador de Gogoa" width="320" height="400" loading="lazy">
         <div>
           <h2>Una persona senior, del diagnóstico al mantenimiento.</h2>
           <blockquote>Quien entiende tu negocio es quien construye el sistema: sin intermediarios y sin equipos que cambian a mitad de proyecto.</blockquote>
