@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/proyectos-ia.html", "destination": "/", "permanent": true },
+    { "source": "/proyectos-ia", "destination": "/", "permanent": true }
+  ]
+}
