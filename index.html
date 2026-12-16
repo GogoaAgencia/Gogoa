@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#24132E">
   <!-- Consentimiento + Consent Mode v2: debe ir antes de cualquier etiqueta -->
   <script src="consent.js"></script>
-  <title>Gogoa · Marketing de captación y proyectos de IA a medida</title>
-  <meta name="description" content="Agencia de marketing de captación y proyectos de datos e IA a medida. Llevamos tus anuncios, web y WhatsApp medidos paso a paso, o automatizamos los informes y avisos de tu empresa.">
-  <meta property="og:title" content="Gogoa · Más clientes y mejores decisiones, con datos e IA">
-  <meta property="og:description" content="Marketing de captación y proyectos de datos e IA a medida, liderados por un estratega senior.">
+  <title>Gogoa · Software a medida con IA y captación de clientes</title>
+  <meta name="description" content="Software a medida con IA para empresas: herramientas internas, portales y automatizaciones conectadas a tus sistemas. Y captación de clientes con anuncios, web y WhatsApp medidos paso a paso.">
+  <meta property="og:title" content="Gogoa · Software a medida, con IA, para el trabajo que hoy se hace a mano">
+  <meta property="og:description" content="Software a medida con IA y marketing de captación, liderados por un estratega senior.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2324132E'/%3E%3Ccircle cx='72' cy='72' r='11' fill='%23D946EF'/%3E%3Ctext x='42' y='70' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='800' font-size='62' fill='white'%3Eg%3C/text%3E%3C/svg%3E">
@@ -213,6 +213,7 @@
     .caso-cifras dd { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; white-space: nowrap; }
     .caso-fuente { font-size: .8125rem; color: var(--pizarra); }
 
+    .resumen-etq { font-size: .75rem; color: var(--fucsia); white-space: nowrap; }
     /* ── Proyectos de IA (resumen en la portada) ── */
     .ia-rejilla { display: grid; gap: 40px; margin-top: 52px; }
     @media (min-width: 960px) { .ia-rejilla { grid-template-columns: 1.2fr 0.8fr; gap: 72px; align-items: start; } }
@@ -356,8 +357,8 @@
     <div class="contenedor">
       <a href="#" class="marca" aria-label="Gogoa, inicio">gogoa</a>
       <nav class="nav" aria-label="Principal">
-        <a href="#servicios">Agencia</a>
-        <a href="proyectos-ia.html">Proyectos de IA</a>
+        <a href="proyectos-ia.html">Software a medida</a>
+        <a href="#servicios">Captación</a>
         <a href="#resultados">Resultados</a>
         <a href="#quien">Quién lidera</a>
         <a href="#contacto" class="boton boton-principal">Solicitar sesión</a>
@@ -370,10 +371,10 @@
     <section class="hero">
       <div class="contenedor hero-rejilla">
         <div>
-          <h1>Más clientes y mejores decisiones, con datos e IA.</h1>
-          <p class="entradilla">Dos formas de trabajar con nosotros: llevamos tu captación, con anuncios, web y WhatsApp medidos paso a paso, o construimos proyectos de datos e IA a medida para que tu empresa trabaje con menos horas de informes y más avisos a tiempo.</p>
+          <h1>Software a medida, con IA, para el trabajo que hoy se hace a mano.</h1>
+          <p class="entradilla">Construimos herramientas internas, portales de clientes y automatizaciones conectadas a los sistemas que ya usáis. Y si lo que necesitas es captar clientes, llevamos tus anuncios, web y WhatsApp medidos paso a paso.</p>
           <div class="hero-acciones">
-            <a href="#contacto" class="boton boton-principal">Solicitar sesión de estrategia</a>
+            <a href="proyectos-ia.html" class="boton boton-principal">Ver software a medida</a>
             <button type="button" id="ctaEarlyWa" class="boton boton-wa">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
               Hablar por WhatsApp
@@ -386,23 +387,28 @@
           </ul>
         </div>
 
-        <figure class="traza" aria-label="Ejemplo del recorrido de un cliente, medido paso a paso">
-          <figcaption class="traza-titulo"><strong>Así se ve un cliente cuando todo está conectado.</strong> Ejemplo de una clínica dental.</figcaption>
+        <figure class="traza" aria-label="Ejemplo de un pedido que entra por email y se da de alta solo">
+          <figcaption class="traza-titulo"><strong>Un pedido por email, sin tocar el teclado.</strong> Ejemplo de una distribuidora.</figcaption>
           <ol>
-            <li><div class="traza-fila"><span class="traza-hora">09:41</span><span class="traza-paso">Ve tu anuncio en Instagram</span><span class="traza-medido">medido</span></div></li>
-            <li><div class="traza-fila"><span class="traza-hora">09:42</span><span class="traza-paso">Entra en tu página y mira precios</span><span class="traza-medido">medido</span></div></li>
-            <li><div class="traza-fila"><span class="traza-hora">09:44</span><span class="traza-paso">Te escribe por WhatsApp</span><span class="traza-medido">medido</span></div></li>
-            <li><div class="traza-fila"><span class="traza-hora">09:45</span><span class="traza-paso">El asistente le responde y pregunta qué necesita</span><span class="traza-medido">medido</span></div></li>
-            <li><div class="traza-fila"><span class="traza-hora">09:58</span><span class="traza-paso">Reserva cita para el jueves</span><span class="traza-medido">medido</span></div></li>
+            <li><div class="traza-fila"><span class="traza-hora">08:02</span><span class="traza-paso">Llega un pedido por email con el PDF adjunto</span><span class="resumen-etq">leído</span></div></li>
+            <li><div class="traza-fila"><span class="traza-hora">08:02</span><span class="traza-paso">El sistema reconoce el cliente y las 14 líneas del pedido</span><span class="resumen-etq">listo</span></div></li>
+            <li><div class="traza-fila"><span class="traza-hora">08:03</span><span class="traza-paso">Da de alta el pedido en vuestro programa de gestión</span><span class="resumen-etq">hecho</span></div></li>
+            <li><div class="traza-fila"><span class="traza-hora">08:03</span><span class="traza-paso">Dos referencias no tienen equivalencia clara</span><span class="resumen-etq">revisar</span></div></li>
+            <li><div class="traza-fila"><span class="traza-hora">08:04</span><span class="traza-paso">Confirmación al cliente preparada para enviar</span><span class="resumen-etq">para ti</span></div></li>
           </ol>
-          <p class="traza-pie">Cuando cada paso queda registrado, sabes qué anuncio trae citas y cuál solo trae clics.</p>
+          <p class="traza-pie">El sistema hace el trabajo repetitivo y deja a tu equipo solo lo que necesita una decisión.</p>
         </figure>
       </div>
     </section>
 
     <!-- Caminos -->
-    <nav class="caminos" aria-label="Elige tu tipo de negocio">
+    <nav class="caminos" aria-label="Elige qué necesitas">
       <div class="contenedor caminos-rejilla">
+        <a href="proyectos-ia.html" class="camino" data-camino="ia">
+          <span class="camino-titulo">Quiero software a medida</span>
+          <span class="camino-texto">Herramientas internas, portales, automatizaciones y agentes de IA para el trabajo que hoy se hace a mano.</span>
+          <span class="camino-accion">Ver software a medida</span>
+        </a>
         <a href="#contacto" class="camino" data-camino="local">
           <span class="camino-titulo">Tengo un negocio de servicios</span>
           <span class="camino-texto">Clínicas, reformas, instaladores, centros de estética. Quieres más citas y presupuestos, y responder antes que tu competencia.</span>
@@ -412,11 +418,6 @@
           <span class="camino-titulo">Tengo una tienda online</span>
           <span class="camino-texto">Shopify, WooCommerce o PrestaShop. Quieres saber qué canal te deja margen y si tus anuncios cuentan bien las ventas.</span>
           <span class="camino-accion">Solicitar sesión de estrategia</span>
-        </a>
-        <a href="proyectos-ia.html" class="camino" data-camino="ia">
-          <span class="camino-titulo">Quiero automatizar tareas con IA</span>
-          <span class="camino-texto">Informes que se hacen solos, avisos cuando algo falla y asistentes que responden por ti. Para cualquier pyme, no solo para marketing.</span>
-          <span class="camino-accion">Ver proyectos de datos e IA</span>
         </a>
       </div>
     </nav>
@@ -522,20 +523,20 @@
     <!-- Proyectos de IA -->
     <section class="banda" id="proyectos-ia">
       <div class="contenedor">
-        <h2>Y si lo que te quita tiempo no es captar clientes, lo automatizamos.</h2>
-        <p class="entradilla">Proyectos de datos e IA a medida para pymes, con precio cerrado antes de empezar. El mismo método que usamos en la agencia, aplicado a ventas, cobros, stock o atención al cliente.</p>
+        <h2>Software a medida para lo que hoy se hace a mano.</h2>
+        <p class="entradilla">Herramientas a medida con IA, con alcance y precio cerrados antes de empezar: para ventas, clientes, pedidos, compras, logística o servicio técnico.</p>
         <div class="ia-rejilla">
           <div class="ia-tipos">
-            <div class="capa"><h3>Informes que se hacen solos</h3><p>Cada lunes, un resumen claro de ventas, cobros y gastos: qué ha pasado y qué conviene hacer.</p></div>
-            <div class="capa capa-ia"><h3>Avisos cuando algo falla</h3><p>Un mensaje en tu móvil si caen las ventas, falla un cobro o se acaba el stock.</p></div>
-            <div class="capa"><h3>Atención a clientes</h3><p>Un asistente responde por WhatsApp o email las preguntas de siempre y te pasa los clientes interesados.</p></div>
-            <div class="capa"><h3>Respuestas para tu equipo</h3><p>Tu equipo pregunta y el asistente responde con vuestros documentos, tarifas y procesos.</p></div>
+            <div class="capa"><h3>Configuradores y presupuestos</h3><p>Precio y margen de un pedido a medida en minutos, no en días.</p></div>
+            <div class="capa capa-ia"><h3>Portales de clientes</h3><p>Tus clientes consultan pedidos y facturas sin llamaros.</p></div>
+            <div class="capa"><h3>Automatizaciones</h3><p>Los pedidos que llegan por email, dados de alta solos en vuestro sistema.</p></div>
+            <div class="capa"><h3>Agentes de IA</h3><p>Previsión de stock, rutas de reparto o un asistente que responde con vuestros documentos.</p></div>
           </div>
           <div class="ia-destacado">
             <p class="caso-sector">Nuestro propio sistema</p>
             <h3>La revisión semanal de 8 cuentas pasa de 4 horas a 15 minutos.</h3>
             <p>Lo construimos primero para nosotros: reúne los datos de todos los clientes, avisa cada día si algo falla y prepara cada lunes las decisiones de la semana.</p>
-            <a href="proyectos-ia.html" class="boton boton-principal">Ver proyectos de datos e IA</a>
+            <a href="proyectos-ia.html" class="boton boton-principal">Ver software a medida</a>
           </div>
         </div>
       </div>
@@ -659,8 +660,8 @@
             <p>Nuestros agentes revisan cada día las cuentas publicitarias, la web, la medición y las conversaciones, y detectan caídas, gastos sin retorno y oportunidades. No toman decisiones solos: cada cambio lo valida y lo ejecuta un estratega.</p>
           </details>
           <details>
-            <summary>¿Hacéis proyectos de IA que no sean de marketing?</summary>
-            <p>Sí. Construimos informes automáticos, avisos y asistentes para ventas, cobros, stock o atención al cliente, con precio cerrado antes de empezar. <a href="proyectos-ia.html">Ver proyectos de datos e IA</a>.</p>
+            <summary>¿Hacéis software que no sea de marketing?</summary>
+            <p>Sí. Construimos herramientas internas, portales, automatizaciones y agentes de IA para ventas, pedidos, stock, logística o atención al cliente, con precio cerrado antes de empezar. <a href="proyectos-ia.html">Ver software a medida</a>.</p>
           </details>
           <details>
             <summary>¿Trabajáis con mi plataforma?</summary>
@@ -751,10 +752,10 @@
       <div class="pie-rejilla">
         <div>
           <a href="#" class="marca">gogoa</a>
-          <p>Marketing de captación y proyectos de datos e IA a medida.</p>
+          <p>Software a medida con IA y marketing de captación.</p>
         </div>
         <ul>
-          <li><a href="proyectos-ia.html">Proyectos de datos e IA</a></li>
+          <li><a href="proyectos-ia.html">Software a medida</a></li>
           <li><a href="mailto:clientes@gogoa.es">clientes@gogoa.es</a></li>
           <li><a href="https://wa.me/34618792084" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="https://instagram.com/gogoa.es" target="_blank" rel="noopener">Instagram</a></li>
@@ -792,7 +793,7 @@
   <div id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitulo">
     <div class="wa-modal-caja">
       <h3 id="waModalTitulo">Antes de abrir WhatsApp</h3>
-      <p>Este chat es para hablar de <strong>captar más clientes, medir mejor tu negocio o un proyecto de datos e IA</strong>. Si es lo que buscas, adelante.</p>
+      <p>Este chat es para hablar de <strong>software a medida, captar más clientes o medir mejor tu negocio</strong>. Si es lo que buscas, adelante.</p>
       <a href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20informaci%C3%B3n%20sobre%20montar%20un%20sistema%20de%20captaci%C3%B3n%20para%20mi%20negocio" target="_blank" rel="noopener" id="waConfirm">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg>
         Sí, abrir WhatsApp
