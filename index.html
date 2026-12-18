@@ -406,12 +406,13 @@
     <section class="hero">
       <div class="contenedor hero-rejilla">
         <div>
-          <h1>Software a medida, con IA, para el trabajo que hoy se hace a mano.</h1>
-          <p class="entradilla">Herramientas internas, portales de clientes, automatizaciones y agentes de IA, diseñados para tu empresa y conectados a los sistemas que ya usáis. Una persona senior, del diagnóstico al mantenimiento.</p>
+          <h1>Software a medida, con IA, para dejar de perder horas en trabajo manual.</h1>
+          <p class="entradilla">Esa tarea que tu equipo repite cada semana, como pasar pedidos, preparar presupuestos o montar el informe, la hace un sistema diseñado para tu empresa y conectado a los programas que ya usáis.</p>
           <div class="hero-acciones">
             <a href="#contacto" class="boton boton-principal">Cuéntanos tu proyecto</a>
             <a href="https://wa.me/34618792084?text=Hola%20Gogoa%2C%20quiero%20hablar%20de%20un%20proyecto%20de%20software%20a%20medida%20para%20mi%20empresa" target="_blank" rel="noopener" class="boton boton-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.31a7.85 7.85 0 0 0-11.13 0 7.85 7.85 0 0 0-1.31 9.41l-1.14 4.17 4.27-1.12a7.84 7.84 0 0 0 3.74.95h.01a7.85 7.85 0 0 0 5.57-13.4Z"/></svg> Hablar por WhatsApp</a>
           </div>
+          <p class="letra-pequena" style="margin-top:14px">En la primera sesión sabrás si tu tarea se puede automatizar y por dónde empezar.</p>
           <ul class="hero-garantias">
             <li>Precio cerrado antes de empezar</li>
             <li>El proyecto es tuyo: código y datos</li>
@@ -430,6 +431,26 @@
           </ol>
           <p class="traza-pie">El sistema hace el trabajo repetitivo y deja a tu equipo solo lo que necesita una decisión.</p>
         </figure>
+      </div>
+    </section>
+
+    <section class="banda" id="coste">
+      <div class="contenedor">
+        <h2>Lo que cuesta no hacer nada.</h2>
+        <p class="entradilla">Una tarea de 5 horas a la semana son 260 horas al año: más de seis semanas de trabajo de una persona. Calcula la tuya.</p>
+        <form class="calc" onsubmit="return false" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:860px;margin-top:24px;align-items:end">
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Horas a la semana
+            <input id="calcHoras" type="number" inputmode="decimal" min="0" step="0.5" value="5" style="font:inherit;padding:12px 14px;border:1px solid var(--linea);border-radius:var(--r-s);background:#fff;color:var(--tinta)">
+          </label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Personas que la hacen
+            <input id="calcPersonas" type="number" inputmode="numeric" min="1" step="1" value="1" style="font:inherit;padding:12px 14px;border:1px solid var(--linea);border-radius:var(--r-s);background:#fff;color:var(--tinta)">
+          </label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Coste por hora (€), si lo sabes
+            <input id="calcCoste" type="number" inputmode="decimal" min="0" step="1" placeholder="Opcional" style="font:inherit;padding:12px 14px;border:1px solid var(--linea);border-radius:var(--r-s);background:#fff;color:var(--tinta)">
+          </label>
+        </form>
+        <p id="calcResultado" aria-live="polite" style="margin-top:22px;font-size:var(--t-3);font-weight:700;max-width:860px"></p>
+        <p class="letra-pequena">Es una cuenta sencilla: horas por semana, por personas, por 52 semanas. En el diagnóstico medimos el proceso real.</p>
       </div>
     </section>
 
@@ -536,7 +557,7 @@
           <div class="tamano"><h3>Proyecto avanzado</h3><p>Conexión con tu ERP o CRM y varias tareas a la vez. De 2 a 3 meses.</p><span class="ejemplo">Ejemplo: ventas y almacén en un solo sistema</span></div>
         </div>
         <ol class="pasos" style="max-width:760px">
-          <li><strong>Sesión de 30 minutos</strong><span>Nos cuentas qué tarea se hace a mano y vemos si merece la pena automatizarla. Te respondemos en menos de 24 horas.</span></li>
+          <li><strong>Primera sesión: sabrás si merece la pena</strong><span>En 30 minutos nos cuentas la tarea y te decimos si se puede automatizar, con qué y por dónde empezar. Si no compensa, también te lo decimos.</span></li>
           <li><strong>Diagnóstico</strong><span>En 5 a 10 días hábiles: mapa del proceso, lo que cuesta hoy en horas y tres propuestas con precio cerrado, plazo y ahorro esperado. Tiene precio cerrado y se descuenta del proyecto.</span></li>
           <li><strong>Alcance en una página</strong><span>Qué se entrega, cuándo, cuánto cuesta, cómo se da por bueno y qué queda fuera. Firmado antes de empezar.</span></li>
           <li><strong>Primer proceso en marcha</strong><span>Un solo proceso, probado con tus datos reales. Ves avances cada dos semanas.</span></li>
@@ -582,6 +603,10 @@
             <p>Depende de la tarea, de cuántas fuentes de datos haya que conectar y de si hay que integrarlo con tu ERP o CRM. Después del diagnóstico recibes tres propuestas, cada una con precio cerrado, plazo y ahorro esperado. El diagnóstico también tiene precio cerrado y se descuenta del proyecto.</p>
           </details>
           <details>
+            <summary>¿Y si prefiero pensármelo?</summary>
+            <p>Es lo normal. Suele faltar una de tres cosas: saber cuánto cuesta hoy la tarea, ver una prueba de que funciona o reducir el riesgo. Para lo primero tienes la <a href="#coste">calculadora</a>; para lo segundo, el diagnóstico mide tu proceso en horas antes de proponer nada; para lo tercero, empezamos por un solo proceso, con precio cerrado y sin permanencia.</p>
+          </details>
+          <details>
             <summary>¿Es seguro conectar la IA a mis sistemas?</summary>
             <p>Lo es si se hace con límites. Cada conexión tiene el permiso mínimo, por defecto solo de lectura; lo que cambia datos lo aprueba una persona; los textos que entran se tratan como datos y no como órdenes; y hay registro y un interruptor de parada. Todo queda escrito en la hoja de seguridad de tu propuesta. <a href="#seguridad">Ver las seis reglas</a>.</p>
           </details>
@@ -620,8 +645,8 @@
     <section class="banda" id="contacto">
       <div class="contenedor contacto-rejilla">
         <div>
-          <h2>Hablemos de tu proyecto.</h2>
-          <p class="entradilla">Cuéntanos qué tarea te quita más tiempo cada semana. Te respondemos en menos de 24 horas.</p>
+          <h2>Cuéntanos qué tarea te quita más tiempo.</h2>
+          <p class="entradilla">Te respondemos en menos de 24 horas, porque cada semana que pasa esa tarea se sigue haciendo a mano.</p>
           <p class="promesa">Cada proyecto lo diseña y lo construye personalmente el fundador, así que trabajamos con un número limitado de proyectos a la vez. Si no somos la opción adecuada, te lo diremos en la primera conversación.</p>
         </div>
 
@@ -801,5 +826,23 @@
   fbq('init', '1563652121852282');
   fbq('track', 'PageView');
   </script>
+<script>
+(function(){
+  var h=document.getElementById('calcHoras'),p=document.getElementById('calcPersonas'),c=document.getElementById('calcCoste'),r=document.getElementById('calcResultado');
+  if(!h||!p||!c||!r) return;
+  function n(x){return x.toLocaleString('es-ES',{maximumFractionDigits:0});}
+  function calc(){
+    var horas=parseFloat(h.value)||0, pers=parseInt(p.value,10)||1, coste=parseFloat(c.value)||0;
+    var anual=horas*pers*52;
+    if(anual<=0){r.textContent='';return;}
+    var semanas=anual/40;
+    var t=n(anual)+' horas al año, unas '+semanas.toLocaleString('es-ES',{maximumFractionDigits:1})+' semanas de trabajo de una persona';
+    if(coste>0) t+=', o '+n(anual*coste)+' € al año';
+    r.textContent=t+'.';
+  }
+  [h,p,c].forEach(function(e){e.addEventListener('input',calc);});
+  calc();
+})();
+</script>
 </body>
 </html>
